@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checks": {
+    "reproduced_landing_manifest.json": true,
+    "reproduced_source_inventory.csv": true,
+    "reproduced_stream_shards.json": true,
+    "reproduced_org_daily_usage_reference.csv": true,
+    "reproduced_batch_summary.json": true,
+    "manifest_hashes_match_landing": true,
+    "all_original_zip_members_preserved": true,
+    "requests_reconciled_independently": true,
+    "counts_reconciled": true,
+    "pdf_copy_matches": true
+  },
+  "source_archive_sha256": "49bdc33693426add261750a0d4e6225d3fc5f9e334dc0689786f43f8d29d1141",
+  "requests_input_known": "2186404.0",
+  "requests_output_known": "2186404.0",
+  "known_request_events": 18215,
+  "csv_rows": 4112,
+  "event_rows": 43200,
+  "aggregate_groups": 11050,
+  "scope": "Python exploration and conceptual batch reference; no Spark/streaming/Cassandra execution"
+}

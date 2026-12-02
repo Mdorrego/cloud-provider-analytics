@@ -1,0 +1,9 @@
+source,rows,column_count,duplicate_candidate_keys,missing_key_rows
+customers_orgs.csv,80,11,0,0
+users.csv,800,7,0,0
+resources.csv,400,7,0,0
+support_tickets.csv,1000,8,0,0
+marketing_touches.csv,1500,7,0,0
+nps_surveys.csv,92,4,0,0
+billing_monthly.csv,240,8,0,0
+usage_events_stream/*.jsonl,43200,13,0,0

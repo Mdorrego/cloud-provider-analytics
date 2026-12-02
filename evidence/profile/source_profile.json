@@ -1,0 +1,518 @@
+{
+  "generated_at_utc": "2026-12-02T00:30:40.402633+00:00",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+  },
+  "landing_bytes": 13235421,
+  "landing_files": 127,
+  "csv_total_rows": 4112,
+  "event_rows": 43200,
+  "event_shards": 120,
+  "event_dates": 60,
+  "event_timestamp_min": "2025-07-03T00:02:00Z",
+  "event_timestamp_max": "2025-08-31T23:58:00Z",
+  "schema_versions": {
+    "2": 32400,
+    "1": 10800
+  },
+  "schema_v2_first_timestamp": "2025-07-18T00:01:00Z",
+  "services": {
+    "networking": 6921,
+    "database": 7419,
+    "compute": 12498,
+    "analytics": 4590,
+    "storage": 7614,
+    "genai": 4158
+  },
+  "metrics": {
+    "requests": 19512,
+    "cpu_hours": 10692,
+    "storage_gb_hours": 12996
+  },
+  "cost_min": "-154.4608",
+  "cost_max": "317.4308",
+  "billing_months": {
+    "2025-06-01": 80,
+    "2025-07-01": 80,
+    "2025-08-01": 80
+  },
+  "billing_currencies": {
+    "USD": 160,
+    "ARS": 51,
+    "EUR": 29
+  },
+  "shards_overlapping_prior_max_timestamp": 119,
+  "rules": {
+    "malformed_json_rows": 0,
+    "value_as_string": 1309,
+    "value_cast_failures_nonempty": 0,
+    "unit_missing_with_value": 2038,
+    "negative_cost_below_minus_0_01": 211,
+    "usd_fx_not_one": 160,
+    "org_nps_outside_minus100_plus100": 1,
+    "csat_outside_1_5_assumed_scale": 40,
+    "requests_fractional": 0
+  },
+  "unknown_org_refs": {
+    "users.csv": 0,
+    "resources.csv": 0,
+    "support_tickets.csv": 0,
+    "marketing_touches.csv": 0,
+    "nps_surveys.csv": 0,
+    "billing_monthly.csv": 0,
+    "events_unknown_org": 0,
+    "events_unknown_resource": 0
+  },
+  "event_resource_mismatches": {
+    "org_id": 0,
+    "service": 0,
+    "region": 0
+  },
+  "sources": {
+    "customers_orgs.csv": {
+      "rows": 80,
+      "columns": [
+        "hq_region",
+        "industry",
+        "is_enterprise",
+        "lifecycle_stage",
+        "marketing_source",
+        "nps_score",
+        "org_id",
+        "org_name",
+        "plan_tier",
+        "sales_rep",
+        "signup_date"
+      ],
+      "candidate_key": [
+        "org_id"
+      ],
+      "duplicate_keys": 0,
+      "missing_key_rows": 0,
+      "missing_by_column": {
+        "hq_region": 0,
+        "industry": 0,
+        "is_enterprise": 0,
+        "lifecycle_stage": 0,
+        "marketing_source": 0,
+        "nps_score": 11,
+        "org_id": 0,
+        "org_name": 0,
+        "plan_tier": 0,
+        "sales_rep": 0,
+        "signup_date": 0
+      },
+      "observed_types": {
+        "hq_region": {
+          "str": 80
+        },
+        "industry": {
+          "str": 80
+        },
+        "is_enterprise": {
+          "str": 80
+        },
+        "lifecycle_stage": {
+          "str": 80
+        },
+        "marketing_source": {
+          "str": 80
+        },
+        "nps_score": {
+          "str": 80
+        },
+        "org_id": {
+          "str": 80
+        },
+        "org_name": {
+          "str": 80
+        },
+        "plan_tier": {
+          "str": 80
+        },
+        "sales_rep": {
+          "str": 80
+        },
+        "signup_date": {
+          "str": 80
+        }
+      }
+    },
+    "users.csv": {
+      "rows": 800,
+      "columns": [
+        "active",
+        "created_at",
+        "email",
+        "last_login",
+        "org_id",
+        "role",
+        "user_id"
+      ],
+      "candidate_key": [
+        "user_id"
+      ],
+      "duplicate_keys": 0,
+      "missing_key_rows": 0,
+      "missing_by_column": {
+        "active": 0,
+        "created_at": 0,
+        "email": 0,
+        "last_login": 139,
+        "org_id": 0,
+        "role": 0,
+        "user_id": 0
+      },
+      "observed_types": {
+        "active": {
+          "str": 800
+        },
+        "created_at": {
+          "str": 800
+        },
+        "email": {
+          "str": 800
+        },
+        "last_login": {
+          "str": 800
+        },
+        "org_id": {
+          "str": 800
+        },
+        "role": {
+          "str": 800
+        },
+        "user_id": {
+          "str": 800
+        }
+      }
+    },
+    "resources.csv": {
+      "rows": 400,
+      "columns": [
+        "created_at",
+        "org_id",
+        "region",
+        "resource_id",
+        "service",
+        "state",
+        "tags_json"
+      ],
+      "candidate_key": [
+        "resource_id"
+      ],
+      "duplicate_keys": 0,
+      "missing_key_rows": 0,
+      "missing_by_column": {
+        "created_at": 0,
+        "org_id": 0,
+        "region": 0,
+        "resource_id": 0,
+        "service": 0,
+        "state": 0,
+        "tags_json": 83
+      },
+      "observed_types": {
+        "created_at": {
+          "str": 400
+        },
+        "org_id": {
+          "str": 400
+        },
+        "region": {
+          "str": 400
+        },
+        "resource_id": {
+          "str": 400
+        },
+        "service": {
+          "str": 400
+        },
+        "state": {
+          "str": 400
+        },
+        "tags_json": {
+          "str": 400
+        }
+      }
+    },
+    "support_tickets.csv": {
+      "rows": 1000,
+      "columns": [
+        "category",
+        "created_at",
+        "csat",
+        "org_id",
+        "resolved_at",
+        "severity",
+        "sla_breached",
+        "ticket_id"
+      ],
+      "candidate_key": [
+        "ticket_id"
+      ],
+      "duplicate_keys": 0,
+      "missing_key_rows": 0,
+      "missing_by_column": {
+        "category": 0,
+        "created_at": 0,
+        "csat": 254,
+        "org_id": 0,
+        "resolved_at": 240,
+        "severity": 0,
+        "sla_breached": 0,
+        "ticket_id": 0
+      },
+      "observed_types": {
+        "category": {
+          "str": 1000
+        },
+        "created_at": {
+          "str": 1000
+        },
+        "csat": {
+          "str": 1000
+        },
+        "org_id": {
+          "str": 1000
+        },
+        "resolved_at": {
+          "str": 1000
+        },
+        "severity": {
+          "str": 1000
+        },
+        "sla_breached": {
+          "str": 1000
+        },
+        "ticket_id": {
+          "str": 1000
+        }
+      }
+    },
+    "marketing_touches.csv": {
+      "rows": 1500,
+      "columns": [
+        "campaign",
+        "channel",
+        "clicked",
+        "converted",
+        "org_id",
+        "timestamp",
+        "touch_id"
+      ],
+      "candidate_key": [
+        "touch_id"
+      ],
+      "duplicate_keys": 0,
+      "missing_key_rows": 0,
+      "missing_by_column": {
+        "campaign": 0,
+        "channel": 0,
+        "clicked": 0,
+        "converted": 0,
+        "org_id": 0,
+        "timestamp": 0,
+        "touch_id": 0
+      },
+      "observed_types": {
+        "campaign": {
+          "str": 1500
+        },
+        "channel": {
+          "str": 1500
+        },
+        "clicked": {
+          "str": 1500
+        },
+        "converted": {
+          "str": 1500
+        },
+        "org_id": {
+          "str": 1500
+        },
+        "timestamp": {
+          "str": 1500
+        },
+        "touch_id": {
+          "str": 1500
+        }
+      }
+    },
+    "nps_surveys.csv": {
+      "rows": 92,
+      "columns": [
+        "comment",
+        "nps_score",
+        "org_id",
+        "survey_date"
+      ],
+      "candidate_key": [
+        "org_id",
+        "survey_date"
+      ],
+      "duplicate_keys": 0,
+      "missing_key_rows": 0,
+      "missing_by_column": {
+        "comment": 10,
+        "nps_score": 19,
+        "org_id": 0,
+        "survey_date": 0
+      },
+      "observed_types": {
+        "comment": {
+          "str": 92
+        },
+        "nps_score": {
+          "str": 92
+        },
+        "org_id": {
+          "str": 92
+        },
+        "survey_date": {
+          "str": 92
+        }
+      }
+    },
+    "billing_monthly.csv": {
+      "rows": 240,
+      "columns": [
+        "credits",
+        "currency",
+        "exchange_rate_to_usd",
+        "invoice_id",
+        "month",
+        "org_id",
+        "subtotal",
+        "taxes"
+      ],
+      "candidate_key": [
+        "invoice_id"
+      ],
+      "duplicate_keys": 0,
+      "missing_key_rows": 0,
+      "missing_by_column": {
+        "credits": 137,
+        "currency": 0,
+        "exchange_rate_to_usd": 0,
+        "invoice_id": 0,
+        "month": 0,
+        "org_id": 0,
+        "subtotal": 0,
+        "taxes": 0
+      },
+      "observed_types": {
+        "credits": {
+          "str": 240
+        },
+        "currency": {
+          "str": 240
+        },
+        "exchange_rate_to_usd": {
+          "str": 240
+        },
+        "invoice_id": {
+          "str": 240
+        },
+        "month": {
+          "str": 240
+        },
+        "org_id": {
+          "str": 240
+        },
+        "subtotal": {
+          "str": 240
+        },
+        "taxes": {
+          "str": 240
+        }
+      }
+    },
+    "usage_events_stream/*.jsonl": {
+      "rows": 43200,
+      "columns": [
+        "carbon_kg",
+        "cost_usd_increment",
+        "event_id",
+        "genai_tokens",
+        "metric",
+        "org_id",
+        "region",
+        "resource_id",
+        "schema_version",
+        "service",
+        "timestamp",
+        "unit",
+        "value"
+      ],
+      "candidate_key": [
+        "event_id"
+      ],
+      "duplicate_keys": 0,
+      "missing_key_rows": 0,
+      "missing_by_column": {
+        "carbon_kg": 10800,
+        "cost_usd_increment": 0,
+        "event_id": 0,
+        "genai_tokens": 40068,
+        "metric": 0,
+        "org_id": 0,
+        "region": 0,
+        "resource_id": 0,
+        "schema_version": 0,
+        "service": 0,
+        "timestamp": 0,
+        "unit": 2075,
+        "value": 877
+      },
+      "observed_types": {
+        "carbon_kg": {
+          "int": 2638,
+          "NoneType": 10800,
+          "float": 29762
+        },
+        "cost_usd_increment": {
+          "float": 43200
+        },
+        "event_id": {
+          "str": 43200
+        },
+        "genai_tokens": {
+          "NoneType": 40068,
+          "int": 3132
+        },
+        "metric": {
+          "str": 43200
+        },
+        "org_id": {
+          "str": 43200
+        },
+        "region": {
+          "str": 43200
+        },
+        "resource_id": {
+          "str": 43200
+        },
+        "schema_version": {
+          "int": 43200
+        },
+        "service": {
+          "str": 43200
+        },
+        "timestamp": {
+          "str": 43200
+        },
+        "unit": {
+          "str": 41125,
+          "NoneType": 2075
+        },
+        "value": {
+          "NoneType": 877,
+          "float": 41014,
+          "str": 1309
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "design_version": "1.0",
+  "design_date": "2026-11-01",
+  "delivery_scope": "first_partial_design_and_foundation",
+  "implemented": [
+    "archive_extraction",
+    "read_only_full_profile",
+    "local_mapreduce_reference"
+  ],
+  "proposed": {
+    "pattern": "Lambda",
+    "intermediate_format": "Parquet",
+    "stream_watermark": "2 hours; pending late-data measurement",
+    "freshness_slo_minutes": 5,
+    "requests_unit": "count",
+    "event_time_zone": "UTC",
+    "retain_missing_v2_as_null": true,
+    "raw_cost_negative_threshold": "-0.01",
+    "usd_fx_policy": "1 plus inconsistency flag; pending business approval",
+    "retention_days": {
+      "landing": 180,
+      "bronze": 90,
+      "silver": 180,
+      "quarantine": 90
+    },
+    "gold_retention_months": 13
+  },
+  "paths": {
+    "landing": "data/raw/datalake/landing",
+    "profile": "evidence/profile",
+    "batch_reference": "evidence/batch_reference"
+  },
+  "open_decisions": [
+    "team_members",
+    "remote_repository",
+    "credits_null_and_sign",
+    "nps_csat_scales",
+    "stream_delay_distribution",
+    "Spark_Java_versions"
+  ],
+  "source_urls": [
+    "https://drive.google.com/file/d/1QYbozOeRe00IduVfMnNFNlXCkrW4ahbx/view?usp=drivesdk",
+    "https://drive.google.com/file/d/1a64xOAl1mV5U6p1DtBXCBZ4IrRmuledo/view?usp=drivesdk",
+    "https://drive.google.com/file/d/19h2aPw2dpY4u6CiOufDs-iy0hOv5RfoT/view?usp=drivesdk"
+  ]
+}

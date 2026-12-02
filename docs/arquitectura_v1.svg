@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="510" viewBox="0 0 505 255">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#708399"/></marker></defs>
+<rect width="505" height="255" fill="white"/>
+<path d="M127 43 L127 62" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M377 43 L377 62" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M127 100 L84 120" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M377 100 L84 120" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M157 142 L177 142" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M322 142 L342 142" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M84 164 L84 186" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M249 164 L84 186" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M417 164 L249 186" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<path d="M322 204 L342 204" stroke="#708399" fill="none" marker-end="url(#a)"/>
+<rect x="12" y="10" width="480" height="33" rx="5" fill="#E8F5F1" stroke="#167865"/>
+<text x="252.0" y="25" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">LANDING ORIGINAL</text>
+<text x="252.0" y="38" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">7 CSV + 120 JSONL | bytes preservados</text>
+<rect x="12" y="62" width="230" height="38" rx="5" fill="#EDF2F8" stroke="#365878"/>
+<text x="127.0" y="77" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">BATCH / PySpark</text>
+<text x="127.0" y="90" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">Maestros + facturación + backfill</text>
+<rect x="262" y="62" width="230" height="38" rx="5" fill="#EDF2F8" stroke="#365878"/>
+<text x="377.0" y="77" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">STREAM / Structured Streaming</text>
+<text x="377.0" y="90" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">Replay derivado + checkpoint</text>
+<rect x="12" y="120" width="145" height="44" rx="5" fill="#EDF2F8" stroke="#365878"/>
+<text x="84.5" y="135" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">BRONZE</text>
+<text x="84.5" y="148" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">Parquet + metadatos</text>
+<rect x="177" y="120" width="145" height="44" rx="5" fill="#EDF2F8" stroke="#365878"/>
+<text x="249.5" y="135" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">SILVER</text>
+<text x="249.5" y="148" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">Tipos + joins + flags</text>
+<rect x="342" y="120" width="150" height="44" rx="5" fill="#EDF2F8" stroke="#365878"/>
+<text x="417.0" y="135" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">GOLD</text>
+<text x="417.0" y="148" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">Marts + cobertura</text>
+<rect x="12" y="186" width="145" height="36" rx="5" fill="#FFF3DE" stroke="#9B6919"/>
+<text x="84.5" y="201" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">QUARANTINE</text>
+<text x="84.5" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">Reglas + payload/ruta</text>
+<rect x="177" y="186" width="145" height="36" rx="5" fill="#EDF2F8" stroke="#365878"/>
+<text x="249.5" y="201" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">CASSANDRA / AstraDB</text>
+<text x="249.5" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">Query-first + upserts</text>
+<rect x="342" y="186" width="150" height="36" rx="5" fill="#EDF2F8" stroke="#365878"/>
+<text x="417.0" y="201" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="7.8" font-weight="bold" fill="#18324A">CONSUMO</text>
+<text x="417.0" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="6.8" fill="#36536A">FinOps / Soporte / Producto</text>
+<text x="252" y="242" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="8" fill="#36536A">Gobierno + seguridad + linaje + calidad + observabilidad</text></svg>

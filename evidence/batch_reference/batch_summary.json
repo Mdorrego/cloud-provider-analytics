@@ -1,0 +1,12 @@
+{
+  "engine": "Python standard library / conceptual MapReduce equivalent",
+  "scope": "Exploration reference only; not a Spark pipeline or certified Gold mart",
+  "events_processed": 43200,
+  "events_rejected": 0,
+  "aggregate_groups": 11050,
+  "input_cost_usd_net_raw": "147433.9778",
+  "output_cost_usd_net_raw": "147433.9778",
+  "cost_reconciled": true,
+  "negative_costs": "Included in net raw cost and flagged; business validity unresolved",
+  "requests": "Only metric=requests and unit=count with numeric value; blank when none known"
+}

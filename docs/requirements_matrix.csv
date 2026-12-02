@@ -1,0 +1,13 @@
+﻿requirement,description,component_evidence,status
+R01,"Problema, usuarios y objetivos medibles",Documento §1; preguntas y metas de diseño,Diseñado
+R02,Justificación Big Data / 5V,Documento §3; evidencia de escala real y decisiones,Medido + diseñado
+R03,Inventario y perfil inicial,§2; source_profile.json; data_dictionary.csv,Ejecutado
+R04,Arquitectura de alto nivel,§3; arquitectura_v1.svg y .mmd,Diseñado
+R05,Patrón justificado,§3; Lambda con batch de maestros y stream de eventos,Decidido
+R06,Matriz requisitos / componentes / 5V,Esta matriz + tabla 5V; docs/requirements_matrix.csv,Documentado
+R07,Diseño del Data Lake,§4; config/project.json; contrato de datos,Diseñado
+R08,Flujos batch y streaming con herramientas,§5; PySpark/Structured Streaming propuestos,Diseñado
+R09,MapReduce o equivalente conceptual,§5; jobs/batch_reference.py + conciliación,Ejecutado localmente
+R10,"Supuestos, riesgos y mitigaciones",§7; DECISIONS.md,Documentado
+R11,"Esfuerzo, roles y recursos",§7; plan de 30 horas-persona,Estimado
+R12,"Repo inicial, README y evidencia","Scripts, datos originales, logs, Git bundle",Preparado; publicar URL

@@ -1,0 +1,16 @@
+flowchart TD
+    L["Landing: CSV y JSONL inmutables"] --> B["Ingesta batch PySpark"]
+    L --> R["Replay cronológico derivado"]
+    R --> T["Structured Streaming y checkpoint"]
+    B --> Z["Bronze Parquet + metadatos"]
+    T --> Z
+    Z --> S["Silver: tipos, joins y calidad"]
+    S --> G["Gold: FinOps, Soporte y Producto"]
+    G --> C["Cassandra / AstraDB query-first"]
+    C --> V["Consumo y analítica"]
+    Z --> Q["Quarantine y registro de incidencias"]
+    S --> Q
+    L --> F["Backfill batch y conciliación"]
+    F --> S
+    O["Gobierno, seguridad, linaje y observabilidad"] -.-> Z
+    O -.-> G

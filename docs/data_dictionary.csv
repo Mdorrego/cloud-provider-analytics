@@ -1,0 +1,66 @@
+﻿source,column,observed_python_types,missing_count,target_type_proposed,rule_or_note
+customers_orgs.csv,hq_region,"{""str"": 80}",0,String,
+customers_orgs.csv,industry,"{""str"": 80}",0,String,
+customers_orgs.csv,is_enterprise,"{""str"": 80}",0,Boolean,
+customers_orgs.csv,lifecycle_stage,"{""str"": 80}",0,String,
+customers_orgs.csv,marketing_source,"{""str"": 80}",0,String,
+customers_orgs.csv,nps_score,"{""str"": 80}",11,"Decimal(8,2); raw String retained; overflow flagged",Business scale pending; do not assume individual 0-10 response
+customers_orgs.csv,org_id,"{""str"": 80}",0,String,Candidate key; nonnull and unique at source grain
+customers_orgs.csv,org_name,"{""str"": 80}",0,String,
+customers_orgs.csv,plan_tier,"{""str"": 80}",0,String,
+customers_orgs.csv,sales_rep,"{""str"": 80}",0,String,
+customers_orgs.csv,signup_date,"{""str"": 80}",0,Date (source precision); UTC Timestamp if extended,
+users.csv,active,"{""str"": 800}",0,Boolean,
+users.csv,created_at,"{""str"": 800}",0,Date (source precision); UTC Timestamp if extended,
+users.csv,email,"{""str"": 800}",0,String,
+users.csv,last_login,"{""str"": 800}",139,Date (source precision); UTC Timestamp if extended,
+users.csv,org_id,"{""str"": 800}",0,String,
+users.csv,role,"{""str"": 800}",0,String,
+users.csv,user_id,"{""str"": 800}",0,String,Candidate key; nonnull and unique at source grain
+resources.csv,created_at,"{""str"": 400}",0,Date (source precision); UTC Timestamp if extended,
+resources.csv,org_id,"{""str"": 400}",0,String,
+resources.csv,region,"{""str"": 400}",0,String,
+resources.csv,resource_id,"{""str"": 400}",0,String,Candidate key; nonnull and unique at source grain
+resources.csv,service,"{""str"": 400}",0,String,
+resources.csv,state,"{""str"": 400}",0,String,
+resources.csv,tags_json,"{""str"": 400}",83,String in Bronze; Array[String] in Silver,
+support_tickets.csv,category,"{""str"": 1000}",0,String,
+support_tickets.csv,created_at,"{""str"": 1000}",0,Date (source precision); UTC Timestamp if extended,
+support_tickets.csv,csat,"{""str"": 1000}",254,"Decimal(6,2); raw String retained; overflow flagged",1-5 is proposed assumption pending validation
+support_tickets.csv,org_id,"{""str"": 1000}",0,String,
+support_tickets.csv,resolved_at,"{""str"": 1000}",240,Date (source precision); UTC Timestamp if extended,
+support_tickets.csv,severity,"{""str"": 1000}",0,String,
+support_tickets.csv,sla_breached,"{""str"": 1000}",0,Boolean,
+support_tickets.csv,ticket_id,"{""str"": 1000}",0,String,Candidate key; nonnull and unique at source grain
+marketing_touches.csv,campaign,"{""str"": 1500}",0,String,
+marketing_touches.csv,channel,"{""str"": 1500}",0,String,
+marketing_touches.csv,clicked,"{""str"": 1500}",0,Boolean,
+marketing_touches.csv,converted,"{""str"": 1500}",0,Boolean,
+marketing_touches.csv,org_id,"{""str"": 1500}",0,String,
+marketing_touches.csv,timestamp,"{""str"": 1500}",0,Date (source precision); UTC Timestamp if extended,
+marketing_touches.csv,touch_id,"{""str"": 1500}",0,String,Candidate key; nonnull and unique at source grain
+nps_surveys.csv,comment,"{""str"": 92}",10,String,
+nps_surveys.csv,nps_score,"{""str"": 92}",19,"Decimal(8,2); raw String retained; overflow flagged",Business scale pending; do not assume individual 0-10 response
+nps_surveys.csv,org_id,"{""str"": 92}",0,String,Candidate key; nonnull and unique at source grain
+nps_surveys.csv,survey_date,"{""str"": 92}",0,Date (source precision); UTC Timestamp if extended,Candidate key; nonnull and unique at source grain
+billing_monthly.csv,credits,"{""str"": 240}",137,"Decimal(20,4); raw String retained; overflow flagged",Null/sign/FX business semantics pending validation
+billing_monthly.csv,currency,"{""str"": 240}",0,String,
+billing_monthly.csv,exchange_rate_to_usd,"{""str"": 240}",0,"Decimal(20,8); raw String retained; overflow flagged",Null/sign/FX business semantics pending validation
+billing_monthly.csv,invoice_id,"{""str"": 240}",0,String,Candidate key; nonnull and unique at source grain
+billing_monthly.csv,month,"{""str"": 240}",0,Date (source precision); UTC Timestamp if extended,
+billing_monthly.csv,org_id,"{""str"": 240}",0,String,
+billing_monthly.csv,subtotal,"{""str"": 240}",0,"Decimal(20,4); raw String retained; overflow flagged",
+billing_monthly.csv,taxes,"{""str"": 240}",0,"Decimal(20,4); raw String retained; overflow flagged",
+usage_events_stream/*.jsonl,carbon_kg,"{""int"": 2638, ""NoneType"": 10800, ""float"": 29762}",10800,"Decimal(20,8); raw String retained; overflow flagged",Absent fields remain null; preserve schema_version and coverage
+usage_events_stream/*.jsonl,cost_usd_increment,"{""float"": 43200}",0,"Decimal(20,8); raw String retained; overflow flagged",Below -0.01 flag; keep raw; distinguish observed net vs certified metric
+usage_events_stream/*.jsonl,event_id,"{""str"": 43200}",0,String,Candidate key; nonnull and unique at source grain
+usage_events_stream/*.jsonl,genai_tokens,"{""NoneType"": 40068, ""int"": 3132}",40068,Long (nonnegative),Absent fields remain null; preserve schema_version and coverage
+usage_events_stream/*.jsonl,metric,"{""str"": 43200}",0,String,
+usage_events_stream/*.jsonl,org_id,"{""str"": 43200}",0,String,
+usage_events_stream/*.jsonl,region,"{""str"": 43200}",0,String,
+usage_events_stream/*.jsonl,resource_id,"{""str"": 43200}",0,String,
+usage_events_stream/*.jsonl,schema_version,"{""int"": 43200}",0,Integer,
+usage_events_stream/*.jsonl,service,"{""str"": 43200}",0,String,
+usage_events_stream/*.jsonl,timestamp,"{""str"": 43200}",0,Timestamp UTC,
+usage_events_stream/*.jsonl,unit,"{""str"": 41125, ""NoneType"": 2075}",2075,String,requests=count; cpu_hours=hours; storage_gb_hours=gb_hours
+usage_events_stream/*.jsonl,value,"{""NoneType"": 877, ""float"": 41014, ""str"": 1309}",877,"Decimal(24,6); raw String retained; overflow flagged",StringType raw reader; Decimal cast with failure flag; unit required when value present

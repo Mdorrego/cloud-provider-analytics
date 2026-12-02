@@ -1,0 +1,52 @@
+$ python3 jobs/prepare_landing.py
+Landing ready: 128 files extracted; 0 identical files preserved
+
+
+exit_code=0
+$ python3 jobs/prepare_landing.py
+Landing ready: 0 files extracted; 128 identical files preserved
+
+
+exit_code=0
+$ python3 jobs/profile_sources.py
+{
+  "landing_files": 127,
+  "landing_bytes": 13235421,
+  "csv_total_rows": 4112,
+  "event_rows": 43200,
+  "event_shards": 120,
+  "schema_versions": {
+    "2": 32400,
+    "1": 10800
+  },
+  "rules": {
+    "malformed_json_rows": 0,
+    "value_as_string": 1309,
+    "value_cast_failures_nonempty": 0,
+    "unit_missing_with_value": 2038,
+    "negative_cost_below_minus_0_01": 211,
+    "usd_fx_not_one": 160,
+    "org_nps_outside_minus100_plus100": 1,
+    "csat_outside_1_5_assumed_scale": 40,
+    "requests_fractional": 0
+  }
+}
+
+
+exit_code=0
+$ python3 jobs/batch_reference.py
+{
+  "engine": "Python standard library / conceptual MapReduce equivalent",
+  "scope": "Exploration reference only; not a Spark pipeline or certified Gold mart",
+  "events_processed": 43200,
+  "events_rejected": 0,
+  "aggregate_groups": 11050,
+  "input_cost_usd_net_raw": "147433.9778",
+  "output_cost_usd_net_raw": "147433.9778",
+  "cost_reconciled": true,
+  "negative_costs": "Included in net raw cost and flagged; business validity unresolved",
+  "requests": "Only metric=requests and unit=count with numeric value; blank when none known"
+}
+
+
+exit_code=0
