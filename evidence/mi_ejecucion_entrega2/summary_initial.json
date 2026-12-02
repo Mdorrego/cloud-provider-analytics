@@ -1,0 +1,110 @@
+{
+  "executed_at_utc": "2026-12-02T17:09:17.109540+00:00",
+  "spark": "3.5.7",
+  "java": "17.0.9",
+  "runtime_seconds": 34.29,
+  "batch": {
+    "customers_orgs": {
+      "input": 80,
+      "bronze": 80,
+      "duplicate_keys": 0
+    },
+    "users": {
+      "input": 800,
+      "bronze": 800,
+      "duplicate_keys": 0
+    },
+    "billing_monthly": {
+      "input": 240,
+      "bronze": 240,
+      "duplicate_keys": 0
+    },
+    "resources": {
+      "input": 400,
+      "bronze": 400,
+      "duplicate_keys": 0
+    }
+  },
+  "audit_count": 43200,
+  "bronze_count": 43200,
+  "silver_quality": {
+    "events": 43200,
+    "eligible_events": 43200,
+    "quarantine_incident_records": 2244,
+    "duplicate_event_ids": 0,
+    "stream_not_accepted": 0,
+    "rules": {
+      "VALUE_WITHOUT_UNIT": 2038,
+      "COST_BELOW_MIN": 211
+    },
+    "customer_nps_out_of_range": 1
+  },
+  "gold": {
+    "rows": 11050,
+    "totals": {
+      "observed_cost_usd": "147433.977800",
+      "eligible_cost_usd": "148351.575900",
+      "requests": "2186404.000000",
+      "genai_tokens": 2558359,
+      "carbon_kg": "367.502378",
+      "event_count": 43200
+    },
+    "daily_anomaly_flags": 247,
+    "mad_by_service": [
+      {
+        "service": "analytics",
+        "service_median": 13.4011,
+        "service_mad": 5.201499999999999
+      },
+      {
+        "service": "compute",
+        "service_median": 18.3837,
+        "service_mad": 8.3083
+      },
+      {
+        "service": "database",
+        "service_median": 10.6656,
+        "service_mad": 4.388400000000001
+      },
+      {
+        "service": "genai",
+        "service_median": 22.206,
+        "service_mad": 8.7796
+      },
+      {
+        "service": "networking",
+        "service_median": 1.949,
+        "service_mad": 0.7387000000000001
+      },
+      {
+        "service": "storage",
+        "service_median": 4.3272,
+        "service_mad": 1.8159999999999998
+      }
+    ]
+  },
+  "gold_digest": {
+    "rows": 11050,
+    "sha256": "bbcfb9808f5701b264d12434d1ebfbc79e1d013ad45958af9d923411cc6fe4df"
+  },
+  "serving": {
+    "backend": "Apache_Cassandra_local",
+    "server": {
+      "release_version": "5.0.6",
+      "cluster_name": "Test Cluster"
+    },
+    "keyspace": "cloud_provider",
+    "expected": {
+      "rows": 11050,
+      "sha256": "7979567b1ab86a94084baabcc0e04823af032d06c6a14093899def4063990ac1"
+    },
+    "after_retry": {
+      "rows": 11050,
+      "sha256": "7979567b1ab86a94084baabcc0e04823af032d06c6a14093899def4063990ac1"
+    },
+    "idempotent": true
+  },
+  "landing_unchanged": true,
+  "parquet_file_count": 95,
+  "parquet_bytes": 20385423
+}

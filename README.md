@@ -1,75 +1,75 @@
-# Cloud Provider Analytics - Primera entrega
+# Cloud Provider Analytics
 
-ISTEA - Minería de Datos II - 2C 2026 - Profesor Diego Mosquera.
-Versión 1.0, preparada el 01/11/2026. Fecha original de la consigna: 07/10/2026 a las 19:00.
-Integrantes y modalidad: completar según cursada. No se acredita presentación previa.
+Segunda entrega de Minería de Datos II, ISTEA. Matías Dorrego. Límite: **18/11/2026, 19:00 Argentina**. Profesor Diego Mosquera.
 
-## Alcance y estado
+Implementación real con PySpark y Apache Cassandra, continuando el historial Git de la primera entrega. Incluye código, datos oficiales, Parquet generado, CQL, resultados y pruebas.
 
-Diseño v1 completo y evidencia mínima real: lectura de 127 archivos, perfil de 47.312 filas y referencia batch MapReduce. Spark, Parquet, streaming, Gold y Cassandra son propuestas pendientes de implementación. No se publicó un repositorio remoto.
+## Revisar la entrega sin instalar
 
-## Ejecutar desde cero
+- `docs/Segunda_Entrega_Mineria_Datos_II.pdf`: informe para evaluación.
+- `artifacts/datalake/`: Bronze, Silver, Gold y quarantine generados.
+- `evidence/entrega2/summary.json`: conteos y tiempos; `stream_progress_initial.json` conserva los micro-lotes iniciales.
+- `evidence/entrega2/cassandra_results.json`: consultas y readback real.
+- `evidence/entrega2/tests.json` y `rerun_idempotency.json`: pruebas.
+- `docs/Guia_Defensa_Mineria_Datos_II.pdf`: material personal de estudio.
 
-Requiere Python 3.10+; se ejecutó con Python 3.12.14. Solo biblioteca estándar, sin dependencias pip para las evidencias.
-Desde la raíz del proyecto, ejecutar en orden:
+## Quickstart Linux x86_64 o WSL2
 
-```bash
-python3 jobs/prepare_landing.py
-python3 jobs/profile_sources.py
-python3 jobs/batch_reference.py
-```
+Requisitos: Python 3.12, Internet para la instalación inicial, unos 2 GB libres y 4 GB de RAM disponibles. Stack validado: Spark 3.5.7, Cassandra 5.0.6, driver 3.29.3, Java 17.0.9. El Java de la demo se instala mediante jdk4py.
 
-En Windows puede usarse `python` en lugar de `python3`.
-El ZIP original se incluye en `data/source/`. La extracción preserva bytes y no sobreescribe un archivo existente distinto. Volver a ejecutar con los mismos datos es seguro. Landing no se edita.
-
-## Resultado esperado
-
-- Perfil: 7 CSV (4.112 filas), 120 JSONL (43.200 eventos), 13.235.421 bytes en Landing.
-- Versiones de eventos: v1=10.800; v2=32.400. 0 duplicados por event_id en esta muestra.
-- 1.309 value como texto convertibles; 877 value nulos; 2.038 unit ausentes con value; 211 costos menores que -0,01.
-- Referencia batch: 11.050 grupos y suma neta cruda 147433.9778 USD, conciliada entre entrada y salida. No es revenue ni costo certificado.
-- requests se toma de metric=requests, unit=count y value numérico. Las métricas desconocidas permanecen vacías; no se imputan ceros.
-
-## Estructura
-
-| Ruta | Contenido |
-| --- | --- |
-| docs/ | Diseño Markdown/PDF, arquitectura SVG/Mermaid, diccionario, matriz, correcciones |
-| data/source/ | ZIP docente original |
-| data/raw/ | Landing regenerable, excluido del versionado |
-| jobs/ | Extracción, perfil y referencia batch |
-| evidence/ | Resultados, hashes, logs y verificación |
-| config/ | Diseño externalizado sin credenciales |
-| DECISIONS.md | Patrón, calidad, serving y decisiones abiertas |
-| notebooks/, infra/, tests/ | Reservados para la segunda etapa; sin implementación ficticia |
-
-## Convenciones y operación
-
-snake_case; timestamps UTC; claves naturales sin renombrar su significado; prefijos de zonas explícitos; código separado de configuración. `config/project.json` registra propuestas y rutas; los scripts reciben rutas por CLI (`--help`).
-La extracción rechaza sobreescrituras distintas. Los otros comandos solo leen Landing y regeneran sus directorios de evidencia. Para repetir en limpio, puede borrarse únicamente `data/raw/` y los directorios de salida generados, preservando `data/source/`; no es necesario borrar checkpoints porque esta entrega no los crea.
-Si faltan datos, ejecutar primero la extracción. Si difiere el hash de un archivo ya existente, conservar esa copia y usar otro `--destination` para revisar el cambio. No editar el original para hacer pasar controles.
-
-## Validación realizada
-
-Lectura completa sin JSON malformado, conciliación de claves/relaciones, conservación de hashes de los originales y comprobación Decimal de costos y conteos. `evidence/execution.log` conserva la ejecución; `evidence/verification.json`, las verificaciones finales. No se ejecutaron Spark, servicios cloud ni CQL.
-No hay pruebas unitarias de un pipeline aún no construido; la prueba de integración disponible es regenerar las evidencias y cotejar conteos, hashes y conciliaciones.
-
-## Repositorio versionado y publicación
-
-El paquete incluye `repository.bundle` fuera de esta carpeta. Desde su directorio:
+Desde la carpeta del proyecto:
 
 ```bash
-git clone repository.bundle cloud-provider-analytics
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-demo.txt
+python jobs/demo_local.py --tests
 ```
 
-El bundle tiene un commit inicial, README y evidencia. También puede inicializarse Git al extraer esta carpeta si no se utiliza el bundle. Publicar en el repositorio acordado y verificar acceso docente es un paso pendiente del equipo; no existe una URL remota verificada.
+El último comando descarga y verifica la distribución oficial de Cassandra, inicia el servidor en loopback, ejecuta el pipeline dos veces, corre las pruebas y detiene Cassandra. Debe terminar con `tests PASS` y generar `run/evidence/tests.json` con `status: PASS`. `run/` contiene la nueva ejecución; `evidence/entrega2/` y `artifacts/` conservan la versión entregada.
 
-## Próxima etapa
+Alternativa Colab: abrir `notebooks/Entrega2_Colab.ipynb`, subir el ZIP completo y ejecutar las celdas en orden. Las ejecuciones acreditadas se realizaron en Linux; no se acredita ejecución en una sesión de Colab.
 
-Confirmar pendientes de negocio y feedback, fijar versiones de Spark/JDK, implementar tres fuentes batch y stream, calidad/quarantine, Silver, mart FinOps, AstraDB, dos consultas y prueba de idempotencia según segunda entrega. El plan de correcciones queda abierto hasta recibir observaciones reales.
+Con Java 17 y Cassandra ya disponible en localhost:9042:
 
-## Fuentes
+```bash
+python -m pip install -r requirements.txt
+python jobs/pipeline.py
+python jobs/pipeline.py
+python tests/integration.py
+```
 
-- [Consigna del proyecto, v1.0, 03/08/2026; secciones 5, 8 y 9.1](https://drive.google.com/file/d/1QYbozOeRe00IduVfMnNFNlXCkrW4ahbx/view?usp=drivesdk)
-- [Planificación académica, v1.0, 31/07/2026; secciones 4.2 y 8](https://drive.google.com/file/d/1a64xOAl1mV5U6p1DtBXCBZ4IrRmuledo/view?usp=drivesdk)
-- [Dataset docente y README.txt del archivo original](https://drive.google.com/file/d/19h2aPw2dpY4u6CiOufDs-iy0hOv5RfoT/view?usp=drivesdk)
+`infra/compose.yaml` permite iniciar Cassandra con `docker compose -f infra/compose.yaml up -d --wait`. El servidor verificado se ejecutó desde la distribución oficial; Compose se ofrece como alternativa y no fue ejecutado en este entorno.
+
+## Astra y alcance de la validación
+
+Se probó **Apache Cassandra local real**, RF=1 y LOCAL_ONE. La consigna §6.2 habilita Cassandra/AstraDB; §6.4 menciona específicamente AstraDB. **No hay ejecución acreditada en AstraDB**. Si el docente exige ese destino, repetir el serving allí.
+
+La conexión Astra está preparada en `serving.py`: crear el keyspace desde su portal y definir `ASTRA_TOKEN`, `ASTRA_SCB` y `CASSANDRA_KEYSPACE` fuera de Git. El script usa LOCAL_QUORUM y omite CREATE KEYSPACE en Astra. Esta modalidad no se probó con una cuenta remota. Ver `config/.env.example`.
+
+## Cómo funciona
+
+Lambda acotada: cuatro CSV batch a Bronze; replay cronológico derivado de 120 JSONL; dos consultas Structured Streaming, una de auditoría y otra con watermark de dos horas y deduplicación por event_id. Silver/Gold se reconstruyen en batch al terminar `availableNow`; luego se publican totales absolutos por clave Cassandra. No es un servicio continuamente encendido.
+
+Los originales se conservan por hash. Las columnas crudas permiten auditar casts. Ausencia v1 no equivale a cero. `daily_cost_usd` suma costos elegibles >= -0,01; `observed_daily_cost_usd` conserva todos los costos numéricos. No son revenue ni facturas certificadas. Valor sin unidad invalida esa medida de uso; mantiene un costo válido.
+
+Quarantine registra incidencias, por lo que puede coexistir con Silver para conservar las métricas utilizables. No sumar sus filas a Silver como conjuntos excluyentes. `--backfill` recupera tardíos desde el Bronze de auditoría y deduplica globalmente por event_id. La prueba controlada demuestra esta recuperación.
+
+Mart: una fila por organización, servicio y fecha UTC. Partition key Cassandra `(org_id, service, usage_month)` y clustering `usage_date DESC`: hasta 31 filas por partición. DDL y consultas ejecutadas en `infra/schema.cql` y `infra/queries.cql`. No se usa ALLOW FILTERING en consumo. Los conteos y lecturas globales del verificador son controles extraordinarios de esta muestra pequeña.
+
+## Operación y límites
+
+- Un escritor por directorio; snapshots preparados antes de promover. No hay transacción distribuida entre Spark y Cassandra ni publicación atómica de todo el mart.
+- Checkpoint exclusivo por consulta. No borrarlo para continuar la misma consulta. Para reconstruir, usar un nuevo `--run-dir run_nuevo`; las rutas de los checkpoints originales no son portables. El paquete lleva muestras como evidencia, no checkpoints para reanudar en otra PC.
+- Snapshots batch completos en esta demo; historia de maestros, borrados en serving y retractions quedan pendientes. No se fabrica SCD2 con un solo snapshot.
+- Dos particiones de shuffle y coalesce(1) en snapshots son decisiones para la muestra. No son parámetros de producción.
+- El mart pequeño se transfiere mediante driver y toLocalIterator; escalar con conector o foreachPartition. RF=1 no demuestra alta disponibilidad.
+- MAD detecta candidatos descriptivos a revisión; no hay etiquetas ni precisión/recall de un clasificador.
+- `--skip-serving` es para desarrollo y no constituye la entrega completa.
+- No se halló feedback docente concreto de la primera entrega. Se registra evolución técnica, sin inventar devoluciones ni aprobaciones.
+
+## Qué subir
+
+Subir el ZIP completo y el informe PDF por el canal de cursada. La guía de defensa es de uso personal. El ZIP externo incorpora `repository.bundle`; `git clone repository.bundle cloud-provider-analytics` reconstruye el historial. No se creó repositorio remoto ni se envió la entrega a terceros. Si la plataforma exige URL de Git, alojar allí el contenido o bundle y comprobar acceso docente.
+
+Ver decisiones en `DECISIONS.md`, gobierno en `docs/gobierno.md` y prioridades hacia el final del 09/12 en `docs/backlog_final.csv`. Fuentes: consigna §§6,8,9.2; planificación 2C2026; dataset docente; diseño v1; documentación oficial Spark/Cassandra.

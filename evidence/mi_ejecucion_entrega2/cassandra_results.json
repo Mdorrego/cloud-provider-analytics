@@ -1,0 +1,142 @@
+{
+  "backend": "Apache_Cassandra_local",
+  "server": {
+    "release_version": "5.0.6",
+    "cluster_name": "Test Cluster"
+  },
+  "keyspace": "cloud_provider",
+  "table": "org_daily_usage_by_service",
+  "consistency": "LOCAL_ONE",
+  "replication_factor": 1,
+  "before": 11050,
+  "expected": {
+    "rows": 11050,
+    "sha256": "7979567b1ab86a94084baabcc0e04823af032d06c6a14093899def4063990ac1"
+  },
+  "after_load": {
+    "rows": 11050,
+    "sha256": "7979567b1ab86a94084baabcc0e04823af032d06c6a14093899def4063990ac1"
+  },
+  "after_retry": {
+    "rows": 11050,
+    "sha256": "7979567b1ab86a94084baabcc0e04823af032d06c6a14093899def4063990ac1"
+  },
+  "idempotent": true,
+  "queries": [
+    {
+      "query": "SELECT usage_date, daily_cost_usd, observed_daily_cost_usd, requests, requests_coverage, cost_anomaly FROM org_daily_usage_by_service WHERE org_id = 'org_0lzjjege' AND service = 'compute' AND usage_month = '2025-08' AND usage_date >= '2025-08-01' AND usage_date <= '2025-08-07';",
+      "rows": [
+        {
+          "usage_date": "2025-08-07",
+          "daily_cost_usd": "11.674100",
+          "observed_daily_cost_usd": "11.674100",
+          "requests": "107.000000",
+          "requests_coverage": 1.0,
+          "cost_anomaly": false
+        },
+        {
+          "usage_date": "2025-08-06",
+          "daily_cost_usd": "11.696500",
+          "observed_daily_cost_usd": "11.696500",
+          "requests": "122.000000",
+          "requests_coverage": 1.0,
+          "cost_anomaly": false
+        },
+        {
+          "usage_date": "2025-08-05",
+          "daily_cost_usd": "18.821900",
+          "observed_daily_cost_usd": "18.821900",
+          "requests": "241.000000",
+          "requests_coverage": 1.0,
+          "cost_anomaly": false
+        },
+        {
+          "usage_date": "2025-08-04",
+          "daily_cost_usd": "1.472600",
+          "observed_daily_cost_usd": "1.472600",
+          "requests": null,
+          "requests_coverage": null,
+          "cost_anomaly": false
+        },
+        {
+          "usage_date": "2025-08-03",
+          "daily_cost_usd": "16.605900",
+          "observed_daily_cost_usd": "16.605900",
+          "requests": "231.000000",
+          "requests_coverage": 1.0,
+          "cost_anomaly": false
+        },
+        {
+          "usage_date": "2025-08-02",
+          "daily_cost_usd": "2.209600",
+          "observed_daily_cost_usd": "2.209600",
+          "requests": null,
+          "requests_coverage": null,
+          "cost_anomaly": false
+        },
+        {
+          "usage_date": "2025-08-01",
+          "daily_cost_usd": "10.064000",
+          "observed_daily_cost_usd": "10.064000",
+          "requests": "133.000000",
+          "requests_coverage": 1.0,
+          "cost_anomaly": false
+        }
+      ]
+    },
+    {
+      "query": "SELECT usage_date, genai_tokens, genai_tokens_coverage, carbon_kg, carbon_coverage FROM org_daily_usage_by_service WHERE org_id = 'org_253j2d54' AND service = 'genai' AND usage_month = '2025-08' LIMIT 7;",
+      "rows": [
+        {
+          "usage_date": "2025-08-31",
+          "genai_tokens": 1012,
+          "genai_tokens_coverage": 1.0,
+          "carbon_kg": "0.021200",
+          "carbon_coverage": 1.0
+        },
+        {
+          "usage_date": "2025-08-30",
+          "genai_tokens": 2589,
+          "genai_tokens_coverage": 1.0,
+          "carbon_kg": "0.033031",
+          "carbon_coverage": 1.0
+        },
+        {
+          "usage_date": "2025-08-28",
+          "genai_tokens": 3715,
+          "genai_tokens_coverage": 1.0,
+          "carbon_kg": "0.023787",
+          "carbon_coverage": 1.0
+        },
+        {
+          "usage_date": "2025-08-24",
+          "genai_tokens": 3434,
+          "genai_tokens_coverage": 1.0,
+          "carbon_kg": "0.075000",
+          "carbon_coverage": 1.0
+        },
+        {
+          "usage_date": "2025-08-23",
+          "genai_tokens": 1917,
+          "genai_tokens_coverage": 1.0,
+          "carbon_kg": "0.030102",
+          "carbon_coverage": 1.0
+        },
+        {
+          "usage_date": "2025-08-22",
+          "genai_tokens": 2312,
+          "genai_tokens_coverage": 1.0,
+          "carbon_kg": "0.043782",
+          "carbon_coverage": 1.0
+        },
+        {
+          "usage_date": "2025-08-21",
+          "genai_tokens": 2035,
+          "genai_tokens_coverage": 1.0,
+          "carbon_kg": "0.072200",
+          "carbon_coverage": 1.0
+        }
+      ]
+    }
+  ]
+}

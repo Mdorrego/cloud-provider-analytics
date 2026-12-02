@@ -4,3 +4,7 @@ __pycache__/
 .env
 .venv/
 checkpoints/
+run/
+run_*/
+test_run/
+local_tools/

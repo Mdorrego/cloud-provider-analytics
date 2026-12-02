@@ -1,0 +1,1312 @@
+{
+  "usage_audit": [
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:51.734Z",
+      "batchId": 0,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 4522.613065326633,
+      "durationMs": {
+        "addBatch": 586,
+        "commitOffsets": 28,
+        "getBatch": 26,
+        "latestOffset": 30,
+        "queryPlanning": 79,
+        "triggerExecution": 795,
+        "walCommit": 31
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": null,
+          "endOffset": {
+            "logOffset": 0
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 4522.613065326633
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:52.541Z",
+      "batchId": 1,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 4460.966542750929,
+      "processedRowsPerSecond": 7982.261640798226,
+      "durationMs": {
+        "addBatch": 323,
+        "commitOffsets": 23,
+        "getBatch": 6,
+        "latestOffset": 24,
+        "queryPlanning": 42,
+        "triggerExecution": 451,
+        "walCommit": 29
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 0
+          },
+          "endOffset": {
+            "logOffset": 1
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 4460.966542750929,
+          "processedRowsPerSecond": 7982.261640798226
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:52.993Z",
+      "batchId": 2,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 7964.601769911505,
+      "processedRowsPerSecond": 10256.410256410258,
+      "durationMs": {
+        "addBatch": 240,
+        "commitOffsets": 23,
+        "getBatch": 6,
+        "latestOffset": 21,
+        "queryPlanning": 35,
+        "triggerExecution": 350,
+        "walCommit": 22
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 1
+          },
+          "endOffset": {
+            "logOffset": 2
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 7964.601769911505,
+          "processedRowsPerSecond": 10256.410256410258
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:53.345Z",
+      "batchId": 3,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10227.272727272728,
+      "processedRowsPerSecond": 11764.70588235294,
+      "durationMs": {
+        "addBatch": 204,
+        "commitOffsets": 22,
+        "getBatch": 7,
+        "latestOffset": 23,
+        "queryPlanning": 27,
+        "triggerExecution": 306,
+        "walCommit": 22
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 2
+          },
+          "endOffset": {
+            "logOffset": 3
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10227.272727272728,
+          "processedRowsPerSecond": 11764.70588235294
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:53.652Z",
+      "batchId": 4,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 11726.384364820848,
+      "processedRowsPerSecond": 12371.134020618558,
+      "durationMs": {
+        "addBatch": 193,
+        "commitOffsets": 22,
+        "getBatch": 6,
+        "latestOffset": 20,
+        "queryPlanning": 26,
+        "triggerExecution": 291,
+        "walCommit": 22
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 3
+          },
+          "endOffset": {
+            "logOffset": 4
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 11726.384364820848,
+          "processedRowsPerSecond": 12371.134020618558
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:53.944Z",
+      "batchId": 5,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 12328.767123287673,
+      "processedRowsPerSecond": 12413.793103448277,
+      "durationMs": {
+        "addBatch": 190,
+        "commitOffsets": 21,
+        "getBatch": 6,
+        "latestOffset": 21,
+        "queryPlanning": 26,
+        "triggerExecution": 290,
+        "walCommit": 24
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 4
+          },
+          "endOffset": {
+            "logOffset": 5
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 12328.767123287673,
+          "processedRowsPerSecond": 12413.793103448277
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:54.235Z",
+      "batchId": 6,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 12371.134020618558,
+      "processedRowsPerSecond": 12456.747404844291,
+      "durationMs": {
+        "addBatch": 187,
+        "commitOffsets": 20,
+        "getBatch": 8,
+        "latestOffset": 23,
+        "queryPlanning": 28,
+        "triggerExecution": 289,
+        "walCommit": 22
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 5
+          },
+          "endOffset": {
+            "logOffset": 6
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 12371.134020618558,
+          "processedRowsPerSecond": 12456.747404844291
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:54.525Z",
+      "batchId": 7,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 12413.793103448277,
+      "processedRowsPerSecond": 13284.132841328412,
+      "durationMs": {
+        "addBatch": 174,
+        "commitOffsets": 23,
+        "getBatch": 5,
+        "latestOffset": 20,
+        "queryPlanning": 23,
+        "triggerExecution": 271,
+        "walCommit": 24
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 6
+          },
+          "endOffset": {
+            "logOffset": 7
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 12413.793103448277,
+          "processedRowsPerSecond": 13284.132841328412
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:54.797Z",
+      "batchId": 8,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 13235.294117647058,
+      "processedRowsPerSecond": 13284.132841328412,
+      "durationMs": {
+        "addBatch": 175,
+        "commitOffsets": 22,
+        "getBatch": 5,
+        "latestOffset": 22,
+        "queryPlanning": 21,
+        "triggerExecution": 271,
+        "walCommit": 25
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 7
+          },
+          "endOffset": {
+            "logOffset": 8
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 13235.294117647058,
+          "processedRowsPerSecond": 13284.132841328412
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:55.069Z",
+      "batchId": 9,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 13235.294117647058,
+      "processedRowsPerSecond": 13284.132841328412,
+      "durationMs": {
+        "addBatch": 173,
+        "commitOffsets": 21,
+        "getBatch": 6,
+        "latestOffset": 29,
+        "queryPlanning": 19,
+        "triggerExecution": 271,
+        "walCommit": 20
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 8
+          },
+          "endOffset": {
+            "logOffset": 9
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 13235.294117647058,
+          "processedRowsPerSecond": 13284.132841328412
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:55.341Z",
+      "batchId": 10,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 13235.294117647058,
+      "processedRowsPerSecond": 13846.153846153846,
+      "durationMs": {
+        "addBatch": 170,
+        "commitOffsets": 22,
+        "getBatch": 5,
+        "latestOffset": 21,
+        "queryPlanning": 20,
+        "triggerExecution": 260,
+        "walCommit": 20
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 9
+          },
+          "endOffset": {
+            "logOffset": 10
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 13235.294117647058,
+          "processedRowsPerSecond": 13846.153846153846
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "893795f3-a546-49cd-b466-b05f85c5ec6d",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:08:55.601Z",
+      "batchId": 11,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 13846.153846153846,
+      "processedRowsPerSecond": 13953.488372093023,
+      "durationMs": {
+        "addBatch": 165,
+        "commitOffsets": 22,
+        "getBatch": 5,
+        "latestOffset": 21,
+        "queryPlanning": 21,
+        "triggerExecution": 258,
+        "walCommit": 22
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 10
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 13846.153846153846,
+          "processedRowsPerSecond": 13953.488372093023
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    }
+  ],
+  "usage_events": [
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:55.939Z",
+      "batchId": 0,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 7500.0,
+      "durationMs": {
+        "addBatch": 363,
+        "commitOffsets": 22,
+        "getBatch": 6,
+        "latestOffset": 22,
+        "queryPlanning": 45,
+        "triggerExecution": 480,
+        "walCommit": 20
+      },
+      "eventTime": {
+        "avg": "2025-07-05T12:00:35.916Z",
+        "max": "2025-07-07T23:59:00.000Z",
+        "min": "2025-07-03T00:02:00.000Z",
+        "watermark": "1970-01-01T00:00:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3600,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 26,
+          "numRowsRemoved": 0,
+          "allRemovalsTimeMs": 2,
+          "commitTimeMs": 36,
+          "memoryUsedBytes": 696064,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 0,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 695776
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": null,
+          "endOffset": {
+            "logOffset": 0
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 7500.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:56.421Z",
+      "batchId": 1,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 7468.879668049793,
+      "processedRowsPerSecond": 9424.083769633507,
+      "durationMs": {
+        "addBatch": 273,
+        "commitOffsets": 23,
+        "getBatch": 6,
+        "latestOffset": 24,
+        "queryPlanning": 29,
+        "triggerExecution": 382,
+        "walCommit": 23
+      },
+      "eventTime": {
+        "avg": "2025-07-10T12:09:14.566Z",
+        "max": "2025-07-12T23:59:00.000Z",
+        "min": "2025-07-08T00:00:00.000Z",
+        "watermark": "2025-07-07T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3728,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 16,
+          "numRowsRemoved": 3472,
+          "allRemovalsTimeMs": 2,
+          "commitTimeMs": 33,
+          "memoryUsedBytes": 1231776,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 2,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 535584
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 0
+          },
+          "endOffset": {
+            "logOffset": 1
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 7468.879668049793,
+          "processedRowsPerSecond": 9424.083769633507
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:56.804Z",
+      "batchId": 2,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 9399.47780678851,
+      "processedRowsPerSecond": 10256.410256410258,
+      "durationMs": {
+        "addBatch": 252,
+        "commitOffsets": 21,
+        "getBatch": 4,
+        "latestOffset": 24,
+        "queryPlanning": 26,
+        "triggerExecution": 351,
+        "walCommit": 22
+      },
+      "eventTime": {
+        "avg": "2025-07-15T11:57:47.850Z",
+        "max": "2025-07-17T23:56:00.000Z",
+        "min": "2025-07-13T00:08:00.000Z",
+        "watermark": "2025-07-12T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3726,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 15,
+          "numRowsRemoved": 3602,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 32,
+          "memoryUsedBytes": 1256512,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 4,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 720672
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 1
+          },
+          "endOffset": {
+            "logOffset": 2
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 9399.47780678851,
+          "processedRowsPerSecond": 10256.410256410258
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:57.156Z",
+      "batchId": 3,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10227.272727272728,
+      "processedRowsPerSecond": 10140.845070422536,
+      "durationMs": {
+        "addBatch": 258,
+        "commitOffsets": 22,
+        "getBatch": 4,
+        "latestOffset": 22,
+        "queryPlanning": 25,
+        "triggerExecution": 355,
+        "walCommit": 22
+      },
+      "eventTime": {
+        "avg": "2025-07-20T11:59:21.583Z",
+        "max": "2025-07-22T23:57:00.000Z",
+        "min": "2025-07-18T00:01:00.000Z",
+        "watermark": "2025-07-17T21:56:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3730,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3596,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 33,
+          "memoryUsedBytes": 1418752,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 6,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 736224
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 2
+          },
+          "endOffset": {
+            "logOffset": 3
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10227.272727272728,
+          "processedRowsPerSecond": 10140.845070422536
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:57.512Z",
+      "batchId": 4,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10112.359550561798,
+      "processedRowsPerSecond": 10404.624277456649,
+      "durationMs": {
+        "addBatch": 253,
+        "commitOffsets": 20,
+        "getBatch": 4,
+        "latestOffset": 22,
+        "queryPlanning": 23,
+        "triggerExecution": 346,
+        "walCommit": 21
+      },
+      "eventTime": {
+        "avg": "2025-07-25T11:54:26.550Z",
+        "max": "2025-07-27T23:58:00.000Z",
+        "min": "2025-07-23T00:02:00.000Z",
+        "watermark": "2025-07-22T21:57:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3705,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3625,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 31,
+          "memoryUsedBytes": 1333088,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 8,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 596448
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 3
+          },
+          "endOffset": {
+            "logOffset": 4
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10112.359550561798,
+          "processedRowsPerSecond": 10404.624277456649
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:57.860Z",
+      "batchId": 5,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10344.827586206897,
+      "processedRowsPerSecond": 10876.132930513595,
+      "durationMs": {
+        "addBatch": 239,
+        "commitOffsets": 20,
+        "getBatch": 4,
+        "latestOffset": 20,
+        "queryPlanning": 25,
+        "triggerExecution": 331,
+        "walCommit": 21
+      },
+      "eventTime": {
+        "avg": "2025-07-30T11:49:07.466Z",
+        "max": "2025-08-01T23:59:00.000Z",
+        "min": "2025-07-28T00:01:00.000Z",
+        "watermark": "2025-07-27T21:58:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3727,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3578,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 32,
+          "memoryUsedBytes": 1347328,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 10,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 750624
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 4
+          },
+          "endOffset": {
+            "logOffset": 5
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10344.827586206897,
+          "processedRowsPerSecond": 10876.132930513595
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:58.192Z",
+      "batchId": 6,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10843.373493975903,
+      "processedRowsPerSecond": 10465.116279069769,
+      "durationMs": {
+        "addBatch": 249,
+        "commitOffsets": 21,
+        "getBatch": 4,
+        "latestOffset": 21,
+        "queryPlanning": 27,
+        "triggerExecution": 344,
+        "walCommit": 20
+      },
+      "eventTime": {
+        "avg": "2025-08-04T12:05:04.416Z",
+        "max": "2025-08-06T23:59:00.000Z",
+        "min": "2025-08-02T00:02:00.000Z",
+        "watermark": "2025-08-01T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3705,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3622,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 32,
+          "memoryUsedBytes": 1553664,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 12,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 828384
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 5
+          },
+          "endOffset": {
+            "logOffset": 6
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10843.373493975903,
+          "processedRowsPerSecond": 10465.116279069769
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:58.537Z",
+      "batchId": 7,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10434.782608695654,
+      "processedRowsPerSecond": 9917.355371900827,
+      "durationMs": {
+        "addBatch": 261,
+        "commitOffsets": 21,
+        "getBatch": 4,
+        "latestOffset": 21,
+        "queryPlanning": 31,
+        "triggerExecution": 362,
+        "walCommit": 21
+      },
+      "eventTime": {
+        "avg": "2025-08-09T12:00:22.633Z",
+        "max": "2025-08-11T23:58:00.000Z",
+        "min": "2025-08-07T00:01:00.000Z",
+        "watermark": "2025-08-06T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3728,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 14,
+          "numRowsRemoved": 3577,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 35,
+          "memoryUsedBytes": 1647808,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 14,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 845088
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 6
+          },
+          "endOffset": {
+            "logOffset": 7
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10434.782608695654,
+          "processedRowsPerSecond": 9917.355371900827
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:58.901Z",
+      "batchId": 8,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 9890.10989010989,
+      "processedRowsPerSecond": 9917.355371900827,
+      "durationMs": {
+        "addBatch": 266,
+        "commitOffsets": 21,
+        "getBatch": 4,
+        "latestOffset": 21,
+        "queryPlanning": 26,
+        "triggerExecution": 363,
+        "walCommit": 23
+      },
+      "eventTime": {
+        "avg": "2025-08-14T11:43:28.783Z",
+        "max": "2025-08-16T23:59:00.000Z",
+        "min": "2025-08-12T00:04:00.000Z",
+        "watermark": "2025-08-11T21:58:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3715,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 15,
+          "numRowsRemoved": 3613,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 33,
+          "memoryUsedBytes": 1326816,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 16,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 520032
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 7
+          },
+          "endOffset": {
+            "logOffset": 8
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 9890.10989010989,
+          "processedRowsPerSecond": 9917.355371900827
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:59.265Z",
+      "batchId": 9,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 9890.10989010989,
+      "processedRowsPerSecond": 9651.4745308311,
+      "durationMs": {
+        "addBatch": 272,
+        "commitOffsets": 20,
+        "getBatch": 5,
+        "latestOffset": 26,
+        "queryPlanning": 25,
+        "triggerExecution": 373,
+        "walCommit": 22
+      },
+      "eventTime": {
+        "avg": "2025-08-19T11:57:17.899Z",
+        "max": "2025-08-21T23:58:00.000Z",
+        "min": "2025-08-17T00:01:00.000Z",
+        "watermark": "2025-08-16T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3709,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 14,
+          "numRowsRemoved": 3606,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 33,
+          "memoryUsedBytes": 998720,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 18,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 491232
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 8
+          },
+          "endOffset": {
+            "logOffset": 9
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 9890.10989010989,
+          "processedRowsPerSecond": 9651.4745308311
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:59.639Z",
+      "batchId": 10,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 9625.668449197861,
+      "processedRowsPerSecond": 10169.49152542373,
+      "durationMs": {
+        "addBatch": 260,
+        "commitOffsets": 22,
+        "getBatch": 4,
+        "latestOffset": 21,
+        "queryPlanning": 24,
+        "triggerExecution": 354,
+        "walCommit": 21
+      },
+      "eventTime": {
+        "avg": "2025-08-24T11:54:26.783Z",
+        "max": "2025-08-26T23:59:00.000Z",
+        "min": "2025-08-22T00:00:00.000Z",
+        "watermark": "2025-08-21T21:58:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3726,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3583,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 33,
+          "memoryUsedBytes": 1207232,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 20,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 766944
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 9
+          },
+          "endOffset": {
+            "logOffset": 10
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 9625.668449197861,
+          "processedRowsPerSecond": 10169.49152542373
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:08:59.994Z",
+      "batchId": 11,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10140.845070422536,
+      "processedRowsPerSecond": 10256.410256410258,
+      "durationMs": {
+        "addBatch": 256,
+        "commitOffsets": 21,
+        "getBatch": 4,
+        "latestOffset": 21,
+        "queryPlanning": 24,
+        "triggerExecution": 351,
+        "walCommit": 22
+      },
+      "eventTime": {
+        "avg": "2025-08-29T11:59:26.233Z",
+        "max": "2025-08-31T23:58:00.000Z",
+        "min": "2025-08-27T00:00:00.000Z",
+        "watermark": "2025-08-26T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3694,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 14,
+          "numRowsRemoved": 3632,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 34,
+          "memoryUsedBytes": 1415584,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 22,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 673824
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 10
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10140.845070422536,
+          "processedRowsPerSecond": 10256.410256410258
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2af7dbf0-3ae3-476a-9d77-8825811184f5",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:09:00.346Z",
+      "batchId": 12,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "addBatch": 116,
+        "commitOffsets": 22,
+        "getBatch": 1,
+        "latestOffset": 0,
+        "queryPlanning": 15,
+        "triggerExecution": 178,
+        "walCommit": 23
+      },
+      "eventTime": {
+        "watermark": "2025-08-31T21:58:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 129,
+          "numRowsUpdated": 0,
+          "allUpdatesTimeMs": 0,
+          "numRowsRemoved": 3565,
+          "allRemovalsTimeMs": 10,
+          "commitTimeMs": 34,
+          "memoryUsedBytes": 745184,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 24,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 96864
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 11
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    }
+  ]
+}

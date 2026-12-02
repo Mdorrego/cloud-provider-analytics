@@ -1,0 +1,12 @@
+id,prioridad,trabajo,responsable,fecha_objetivo,evidencia,estado
+M01,Obligatorio,Revisar feedback del 18/11 y congelar alcance con el docente,Matías Dorrego,2026-11-18,Acta y backlog actualizado,Pendiente de jornada
+M02,Obligatorio,Confirmar Astra si el docente exige el destino de §6.4 y repetir CQL allí,Matías Dorrego,2026-11-20,cassandra_results.json con backend Astra_CQL,Depende de cuenta y validación docente
+M03,Obligatorio,Marts Soporte y revenue con reglas de credits y FX confirmadas,Matías Dorrego y referente de dominio por definir,2026-11-25,"Parquet, CQL y conciliaciones",Pendiente
+M04,Obligatorio,Completar cinco consultas finales y consumo analítico,Matías Dorrego,2026-11-30,Matriz consulta tabla y resultados,Pendiente
+M05,Obligatorio,Incrementalizar promoción Gold y probar fallos de publicación,Matías Dorrego,2026-12-02,"Fechas afectadas, retries y reconciliación",Pendiente
+M06,Obligatorio,"Cerrar diccionario final, ML o analítica acordada, presentación y video",Matías Dorrego,2026-12-07,Artefactos y ensayo de defensa,Pendiente
+M07,Obligatorio,Alojar el repositorio y verificar acceso por canal de cursada,Matías Dorrego,2026-11-18,URL o recepción del bundle verificada,Pendiente del canal
+S01,Deseable,Compactación incremental y tuning con mayor volumen,Matías Dorrego,2026-12-04,Tamaños y planes comparados,Pendiente
+S02,Deseable,"RBAC, métricas históricas y alertas automáticas",Matías Dorrego,2026-12-04,Controles y alertas probados,Pendiente
+W01,Fuera de alcance,"Clúster multirregión, Kafka y autoscaling",Sin asignación,No planificado,No requerido para el MVP,Fuera de alcance
+W02,Fuera de alcance,Clasificador supervisado sin etiquetas fiables,Sin asignación,No planificado,No se promete precisión ni recall,Fuera de alcance

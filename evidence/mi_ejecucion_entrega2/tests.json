@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "independent_full_dataset_totals": {
+    "observed": "147433.9778",
+    "eligible": "148351.5759",
+    "requests": "2186404.0",
+    "carbon": "367.502378",
+    "tokens": 2558359,
+    "events": 43200
+  },
+  "checkpoint_restart_no_new_rows": true,
+  "real_cassandra_readback_and_retry": true,
+  "landing_hashes_preserved": true,
+  "fixture_raw": 8,
+  "fixture_stream_unique": 4,
+  "dropped_by_watermark": 1,
+  "duplicates_metric": 1,
+  "null_v1_preserved": true,
+  "numeric_string_cast": true,
+  "invalid_cast_quarantined": true,
+  "negative_cost_flagged_and_preserved": true,
+  "unit_rule_enforced": true,
+  "malformed_and_null_id_quarantined": true,
+  "backfill_recovered": 1,
+  "backfill_eligible_events": 5
+}

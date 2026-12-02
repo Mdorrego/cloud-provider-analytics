@@ -1,0 +1,12 @@
+{
+  "before": 11050,
+  "after_load": {
+    "rows": 11050,
+    "sha256": "7979567b1ab86a94084baabcc0e04823af032d06c6a14093899def4063990ac1"
+  },
+  "after_retry": {
+    "rows": 11050,
+    "sha256": "7979567b1ab86a94084baabcc0e04823af032d06c6a14093899def4063990ac1"
+  },
+  "idempotent": true
+}

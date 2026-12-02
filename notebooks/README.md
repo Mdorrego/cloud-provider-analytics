@@ -1,1 +1,1 @@
-Reservado para exploración Spark en la segunda etapa. La evidencia actual se reproduce con jobs/.
+Entrega2_Colab.ipynb adapta el Quickstart para subir el ZIP y ejecutar jobs/demo_local.py --tests en Colab. No contiene salidas de ejecución inventadas; las ejecuciones acreditadas y adjuntas se realizaron en Linux con el stack fijado. La lógica y las pruebas viven en jobs/ y tests/.

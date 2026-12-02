@@ -1,0 +1,77 @@
+{
+  "usage_audit": [
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "115f26b2-25fb-49a7-8d85-6873927548db",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:28:24.117Z",
+      "batchId": 12,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 1,
+        "triggerExecution": 38
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 11
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    }
+  ],
+  "usage_events": [
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "1c5aecc4-5668-4ca2-904c-ea35bf232f83",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:28:24.206Z",
+      "batchId": 13,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 0,
+        "triggerExecution": 11
+      },
+      "eventTime": {
+        "watermark": "2025-08-31T21:58:00.000Z"
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 11
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    }
+  ]
+}

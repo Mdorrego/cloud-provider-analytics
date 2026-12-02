@@ -1,0 +1,15 @@
+requisito,estado,evidencia
+Arquitectura actualizada,Implementado,docs/arquitectura_v2.svg
+Correcciones de primera entrega,Evolución técnica implementada; feedback docente no encontrado,docs/corrections_plan.csv
+Tres maestros Bronze,Cuatro fuentes batch validadas,evidence/entrega2/summary.json
+Streaming esquema watermark dedupe checkpoint tardíos,Implementado y probado,stream_progress_initial.json y tests.json
+Silver eventos y un maestro con features,Implementado; más de tres métricas,artifacts/datalake/silver y gold
+Calidad y quarantine,Implementado con incidencias reales,quarantine_samples.json
+Gold FinOps,11.050 filas únicas,artifacts/datalake/gold
+Keyspace tabla y dos CQL,Validado en Cassandra local real; no en Astra,cassandra_results.json
+Idempotencia,Conteos y contenido iguales,rerun_idempotency.json y serving_idempotency.json
+Analítica,MAD descriptivo implementado; no ML supervisado,analytics.json
+Gobierno y metadatos,Controles locales ejecutados; políticas productivas propuestas,docs/gobierno.md
+Pruebas y Quickstart,PASS en Linux con stack fijado,logs y tests.json
+Backlog,Priorizado; actualizar tras feedback del 18/11,docs/backlog_final.csv
+Repositorio,Historial Git y bundle; no URL remota publicada,repository.bundle

@@ -1,2 +1,7 @@
-﻿priority,feedback,responsible,target_date,expected_evidence,status
-,,,,,Awaiting actual teacher feedback
+id,prioridad,evolucion,evidencia,estado
+C01,Alta,Del diseño a ejecución Spark/Parquet,jobs/pipeline.py y artifacts/datalake,Implementado
+C02,Alta,Replay cronológico con originales preservados,SHA-256 y prueba de tardanza,Implementado
+C03,Alta,Quarantine por métrica y preservación de costos observados,quality_flags y tests.json,Implementado
+C04,Alta,Serving real y reintento de valores absolutos,CQL y digest completo,Implementado
+C05,Media,"Versiones, Quickstart y pruebas de entorno",demo_local.py y logs,Implementado
+C06,Pendiente docente,Devolución específica de la primera entrega,No se encontró una devolución atribuible al docente,No inventada

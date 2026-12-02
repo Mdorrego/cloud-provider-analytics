@@ -1,1 +1,1 @@
-Sin servicios desplegados. Spark/JDK y Cassandra/AstraDB se fijarán y validarán antes de la implementación.
+Cassandra 5.0.6 real validado localmente mediante su distribución oficial, Java 17.0.9, Spark 3.5.7 y driver 3.29.3. schema.cql y queries.cql documentan DDL y las dos consultas ejecutadas. compose.yaml ofrece un despliegue alternativo en Docker, no acreditado como ejecutado. El Quickstart jobs/demo_local.py descarga/verifica Cassandra e inicia y detiene el servidor en loopback. La configuración Astra es opcional y no fue ejecutada con una cuenta remota.

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "counts": {
+    "bronze/usage_audit": 43200,
+    "bronze/usage_events": 43200,
+    "silver/usage_events": 43200,
+    "gold/org_daily_usage_by_service": 11050,
+    "quarantine/usage_events": 2244
+  },
+  "digest": {
+    "rows": 11050,
+    "sha256": "bbcfb9808f5701b264d12434d1ebfbc79e1d013ad45958af9d923411cc6fe4df"
+  },
+  "same_as_execution": true,
+  "portable_stream_snapshots": true
+}

@@ -1,0 +1,1312 @@
+{
+  "usage_audit": [
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:50.569Z",
+      "batchId": 0,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 4812.834224598931,
+      "durationMs": {
+        "addBatch": 555,
+        "commitOffsets": 27,
+        "getBatch": 30,
+        "latestOffset": 27,
+        "queryPlanning": 64,
+        "triggerExecution": 747,
+        "walCommit": 29
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": null,
+          "endOffset": {
+            "logOffset": 0
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 4812.834224598931
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:51.329Z",
+      "batchId": 1,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 4736.8421052631575,
+      "processedRowsPerSecond": 9809.264305177112,
+      "durationMs": {
+        "addBatch": 259,
+        "commitOffsets": 23,
+        "getBatch": 7,
+        "latestOffset": 21,
+        "queryPlanning": 28,
+        "triggerExecution": 367,
+        "walCommit": 25
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 0
+          },
+          "endOffset": {
+            "logOffset": 1
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 4736.8421052631575,
+          "processedRowsPerSecond": 9809.264305177112
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:51.697Z",
+      "batchId": 2,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 9782.608695652174,
+      "processedRowsPerSecond": 9917.355371900827,
+      "durationMs": {
+        "addBatch": 246,
+        "commitOffsets": 26,
+        "getBatch": 5,
+        "latestOffset": 21,
+        "queryPlanning": 42,
+        "triggerExecution": 363,
+        "walCommit": 19
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 1
+          },
+          "endOffset": {
+            "logOffset": 2
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 9782.608695652174,
+          "processedRowsPerSecond": 9917.355371900827
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:52.061Z",
+      "batchId": 3,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 9890.10989010989,
+      "processedRowsPerSecond": 11285.26645768025,
+      "durationMs": {
+        "addBatch": 224,
+        "commitOffsets": 23,
+        "getBatch": 6,
+        "latestOffset": 19,
+        "queryPlanning": 24,
+        "triggerExecution": 319,
+        "walCommit": 21
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 2
+          },
+          "endOffset": {
+            "logOffset": 3
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 9890.10989010989,
+          "processedRowsPerSecond": 11285.26645768025
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:52.381Z",
+      "batchId": 4,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 11250.0,
+      "processedRowsPerSecond": 12500.000000000002,
+      "durationMs": {
+        "addBatch": 193,
+        "commitOffsets": 23,
+        "getBatch": 5,
+        "latestOffset": 22,
+        "queryPlanning": 22,
+        "triggerExecution": 288,
+        "walCommit": 21
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 3
+          },
+          "endOffset": {
+            "logOffset": 4
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 11250.0,
+          "processedRowsPerSecond": 12500.000000000002
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:52.670Z",
+      "batchId": 5,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 12456.747404844291,
+      "processedRowsPerSecond": 12811.38790035587,
+      "durationMs": {
+        "addBatch": 182,
+        "commitOffsets": 23,
+        "getBatch": 6,
+        "latestOffset": 23,
+        "queryPlanning": 25,
+        "triggerExecution": 281,
+        "walCommit": 20
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 4
+          },
+          "endOffset": {
+            "logOffset": 5
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 12456.747404844291,
+          "processedRowsPerSecond": 12811.38790035587
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:52.952Z",
+      "batchId": 6,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 12765.957446808512,
+      "processedRowsPerSecond": 11501.597444089457,
+      "durationMs": {
+        "addBatch": 213,
+        "commitOffsets": 20,
+        "getBatch": 6,
+        "latestOffset": 22,
+        "queryPlanning": 29,
+        "triggerExecution": 313,
+        "walCommit": 21
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 5
+          },
+          "endOffset": {
+            "logOffset": 6
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 12765.957446808512,
+          "processedRowsPerSecond": 11501.597444089457
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:53.266Z",
+      "batchId": 7,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 11464.968152866242,
+      "processedRowsPerSecond": 13284.132841328412,
+      "durationMs": {
+        "addBatch": 185,
+        "commitOffsets": 18,
+        "getBatch": 6,
+        "latestOffset": 19,
+        "queryPlanning": 21,
+        "triggerExecution": 271,
+        "walCommit": 21
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 6
+          },
+          "endOffset": {
+            "logOffset": 7
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 11464.968152866242,
+          "processedRowsPerSecond": 13284.132841328412
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:53.538Z",
+      "batchId": 8,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 13235.294117647058,
+      "processedRowsPerSecond": 13533.834586466164,
+      "durationMs": {
+        "addBatch": 184,
+        "commitOffsets": 17,
+        "getBatch": 6,
+        "latestOffset": 18,
+        "queryPlanning": 20,
+        "triggerExecution": 266,
+        "walCommit": 19
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 7
+          },
+          "endOffset": {
+            "logOffset": 8
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 13235.294117647058,
+          "processedRowsPerSecond": 13533.834586466164
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:53.805Z",
+      "batchId": 9,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 13483.14606741573,
+      "processedRowsPerSecond": 13584.905660377357,
+      "durationMs": {
+        "addBatch": 178,
+        "commitOffsets": 17,
+        "getBatch": 5,
+        "latestOffset": 25,
+        "queryPlanning": 19,
+        "triggerExecution": 265,
+        "walCommit": 19
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 8
+          },
+          "endOffset": {
+            "logOffset": 9
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 13483.14606741573,
+          "processedRowsPerSecond": 13584.905660377357
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:54.071Z",
+      "batchId": 10,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 13533.834586466164,
+      "processedRowsPerSecond": 13333.333333333332,
+      "durationMs": {
+        "addBatch": 185,
+        "commitOffsets": 21,
+        "getBatch": 6,
+        "latestOffset": 18,
+        "queryPlanning": 18,
+        "triggerExecution": 270,
+        "walCommit": 21
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 9
+          },
+          "endOffset": {
+            "logOffset": 10
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 13533.834586466164,
+          "processedRowsPerSecond": 13333.333333333332
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "db740f3e-67a8-4fbd-9b5b-7fd23a43e65e",
+      "runId": "1d5dfd81-a36d-4a9e-afb9-312d6b54ab05",
+      "name": "main_usage_audit",
+      "timestamp": "2026-11-18T02:27:54.342Z",
+      "batchId": 11,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 13284.132841328412,
+      "processedRowsPerSecond": 12676.056338028171,
+      "durationMs": {
+        "addBatch": 193,
+        "commitOffsets": 21,
+        "getBatch": 5,
+        "latestOffset": 20,
+        "queryPlanning": 20,
+        "triggerExecution": 284,
+        "walCommit": 22
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 10
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 13284.132841328412,
+          "processedRowsPerSecond": 12676.056338028171
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    }
+  ],
+  "usage_events": [
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:54.705Z",
+      "batchId": 0,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 7758.620689655172,
+      "durationMs": {
+        "addBatch": 348,
+        "commitOffsets": 20,
+        "getBatch": 6,
+        "latestOffset": 17,
+        "queryPlanning": 52,
+        "triggerExecution": 464,
+        "walCommit": 16
+      },
+      "eventTime": {
+        "avg": "2025-07-05T12:00:35.916Z",
+        "max": "2025-07-07T23:59:00.000Z",
+        "min": "2025-07-03T00:02:00.000Z",
+        "watermark": "1970-01-01T00:00:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3600,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 20,
+          "numRowsRemoved": 0,
+          "allRemovalsTimeMs": 1,
+          "commitTimeMs": 27,
+          "memoryUsedBytes": 696064,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 0,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 695776
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": null,
+          "endOffset": {
+            "logOffset": 0
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 7758.620689655172
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:55.171Z",
+      "batchId": 1,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 7725.321888412017,
+      "processedRowsPerSecond": 10169.49152542373,
+      "durationMs": {
+        "addBatch": 264,
+        "commitOffsets": 18,
+        "getBatch": 6,
+        "latestOffset": 18,
+        "queryPlanning": 26,
+        "triggerExecution": 354,
+        "walCommit": 18
+      },
+      "eventTime": {
+        "avg": "2025-07-10T12:09:14.566Z",
+        "max": "2025-07-12T23:59:00.000Z",
+        "min": "2025-07-08T00:00:00.000Z",
+        "watermark": "2025-07-07T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3728,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 15,
+          "numRowsRemoved": 3472,
+          "allRemovalsTimeMs": 3,
+          "commitTimeMs": 28,
+          "memoryUsedBytes": 1231776,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 2,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 535584
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 0
+          },
+          "endOffset": {
+            "logOffset": 1
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 7725.321888412017,
+          "processedRowsPerSecond": 10169.49152542373
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:55.526Z",
+      "batchId": 2,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10140.845070422536,
+      "processedRowsPerSecond": 10140.845070422536,
+      "durationMs": {
+        "addBatch": 269,
+        "commitOffsets": 18,
+        "getBatch": 7,
+        "latestOffset": 19,
+        "queryPlanning": 24,
+        "triggerExecution": 355,
+        "walCommit": 18
+      },
+      "eventTime": {
+        "avg": "2025-07-15T11:57:47.850Z",
+        "max": "2025-07-17T23:56:00.000Z",
+        "min": "2025-07-13T00:08:00.000Z",
+        "watermark": "2025-07-12T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3726,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3602,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 26,
+          "memoryUsedBytes": 1256512,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 4,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 720672
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 1
+          },
+          "endOffset": {
+            "logOffset": 2
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10140.845070422536,
+          "processedRowsPerSecond": 10140.845070422536
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:55.882Z",
+      "batchId": 3,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10112.359550561798,
+      "processedRowsPerSecond": 10285.714285714286,
+      "durationMs": {
+        "addBatch": 268,
+        "commitOffsets": 17,
+        "getBatch": 5,
+        "latestOffset": 17,
+        "queryPlanning": 24,
+        "triggerExecution": 350,
+        "walCommit": 17
+      },
+      "eventTime": {
+        "avg": "2025-07-20T11:59:21.583Z",
+        "max": "2025-07-22T23:57:00.000Z",
+        "min": "2025-07-18T00:01:00.000Z",
+        "watermark": "2025-07-17T21:56:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3730,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3596,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 26,
+          "memoryUsedBytes": 1418752,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 6,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 736224
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 2
+          },
+          "endOffset": {
+            "logOffset": 3
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10112.359550561798,
+          "processedRowsPerSecond": 10285.714285714286
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:56.233Z",
+      "batchId": 4,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10256.410256410258,
+      "processedRowsPerSecond": 10198.30028328612,
+      "durationMs": {
+        "addBatch": 252,
+        "commitOffsets": 17,
+        "getBatch": 5,
+        "latestOffset": 17,
+        "queryPlanning": 40,
+        "triggerExecution": 353,
+        "walCommit": 18
+      },
+      "eventTime": {
+        "avg": "2025-07-25T11:54:26.550Z",
+        "max": "2025-07-27T23:58:00.000Z",
+        "min": "2025-07-23T00:02:00.000Z",
+        "watermark": "2025-07-22T21:57:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3705,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3625,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 25,
+          "memoryUsedBytes": 1333088,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 8,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 596448
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 3
+          },
+          "endOffset": {
+            "logOffset": 4
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10256.410256410258,
+          "processedRowsPerSecond": 10198.30028328612
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:56.587Z",
+      "batchId": 5,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10169.49152542373,
+      "processedRowsPerSecond": 10746.268656716416,
+      "durationMs": {
+        "addBatch": 254,
+        "commitOffsets": 18,
+        "getBatch": 5,
+        "latestOffset": 16,
+        "queryPlanning": 23,
+        "triggerExecution": 335,
+        "walCommit": 16
+      },
+      "eventTime": {
+        "avg": "2025-07-30T11:49:07.466Z",
+        "max": "2025-08-01T23:59:00.000Z",
+        "min": "2025-07-28T00:01:00.000Z",
+        "watermark": "2025-07-27T21:58:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3727,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3578,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 26,
+          "memoryUsedBytes": 1347328,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 10,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 750624
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 4
+          },
+          "endOffset": {
+            "logOffset": 5
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10169.49152542373,
+          "processedRowsPerSecond": 10746.268656716416
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:56.923Z",
+      "batchId": 6,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10714.285714285714,
+      "processedRowsPerSecond": 10746.268656716416,
+      "durationMs": {
+        "addBatch": 252,
+        "commitOffsets": 16,
+        "getBatch": 5,
+        "latestOffset": 18,
+        "queryPlanning": 24,
+        "triggerExecution": 335,
+        "walCommit": 17
+      },
+      "eventTime": {
+        "avg": "2025-08-04T12:05:04.416Z",
+        "max": "2025-08-06T23:59:00.000Z",
+        "min": "2025-08-02T00:02:00.000Z",
+        "watermark": "2025-08-01T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3705,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3622,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 26,
+          "memoryUsedBytes": 1553664,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 12,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 828384
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 5
+          },
+          "endOffset": {
+            "logOffset": 6
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10714.285714285714,
+          "processedRowsPerSecond": 10746.268656716416
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:57.259Z",
+      "batchId": 7,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10714.285714285714,
+      "processedRowsPerSecond": 10682.492581602373,
+      "durationMs": {
+        "addBatch": 252,
+        "commitOffsets": 18,
+        "getBatch": 5,
+        "latestOffset": 18,
+        "queryPlanning": 25,
+        "triggerExecution": 337,
+        "walCommit": 17
+      },
+      "eventTime": {
+        "avg": "2025-08-09T12:00:22.633Z",
+        "max": "2025-08-11T23:58:00.000Z",
+        "min": "2025-08-07T00:01:00.000Z",
+        "watermark": "2025-08-06T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3728,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 11,
+          "numRowsRemoved": 3577,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 26,
+          "memoryUsedBytes": 1647808,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 14,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 845088
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 6
+          },
+          "endOffset": {
+            "logOffset": 7
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10714.285714285714,
+          "processedRowsPerSecond": 10682.492581602373
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:57.597Z",
+      "batchId": 8,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10650.887573964495,
+      "processedRowsPerSecond": 10619.469026548672,
+      "durationMs": {
+        "addBatch": 258,
+        "commitOffsets": 18,
+        "getBatch": 4,
+        "latestOffset": 17,
+        "queryPlanning": 22,
+        "triggerExecution": 339,
+        "walCommit": 18
+      },
+      "eventTime": {
+        "avg": "2025-08-14T11:43:28.783Z",
+        "max": "2025-08-16T23:59:00.000Z",
+        "min": "2025-08-12T00:04:00.000Z",
+        "watermark": "2025-08-11T21:58:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3715,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 11,
+          "numRowsRemoved": 3613,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 24,
+          "memoryUsedBytes": 1326816,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 16,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 520032
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 7
+          },
+          "endOffset": {
+            "logOffset": 8
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10650.887573964495,
+          "processedRowsPerSecond": 10619.469026548672
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:57.937Z",
+      "batchId": 9,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10588.235294117647,
+      "processedRowsPerSecond": 10942.24924012158,
+      "durationMs": {
+        "addBatch": 246,
+        "commitOffsets": 18,
+        "getBatch": 5,
+        "latestOffset": 20,
+        "queryPlanning": 22,
+        "triggerExecution": 329,
+        "walCommit": 17
+      },
+      "eventTime": {
+        "avg": "2025-08-19T11:57:17.899Z",
+        "max": "2025-08-21T23:58:00.000Z",
+        "min": "2025-08-17T00:01:00.000Z",
+        "watermark": "2025-08-16T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3709,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 12,
+          "numRowsRemoved": 3606,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 26,
+          "memoryUsedBytes": 998720,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 18,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 491232
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 8
+          },
+          "endOffset": {
+            "logOffset": 9
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10588.235294117647,
+          "processedRowsPerSecond": 10942.24924012158
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:58.267Z",
+      "batchId": 10,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 10909.090909090908,
+      "processedRowsPerSecond": 11501.597444089457,
+      "durationMs": {
+        "addBatch": 235,
+        "commitOffsets": 17,
+        "getBatch": 4,
+        "latestOffset": 17,
+        "queryPlanning": 21,
+        "triggerExecution": 313,
+        "walCommit": 17
+      },
+      "eventTime": {
+        "avg": "2025-08-24T11:54:26.783Z",
+        "max": "2025-08-26T23:59:00.000Z",
+        "min": "2025-08-22T00:00:00.000Z",
+        "watermark": "2025-08-21T21:58:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3726,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 12,
+          "numRowsRemoved": 3583,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 25,
+          "memoryUsedBytes": 1207232,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 20,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 766944
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 9
+          },
+          "endOffset": {
+            "logOffset": 10
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 10909.090909090908,
+          "processedRowsPerSecond": 11501.597444089457
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:58.580Z",
+      "batchId": 11,
+      "numInputRows": 3600,
+      "inputRowsPerSecond": 11501.597444089457,
+      "processedRowsPerSecond": 10374.639769452451,
+      "durationMs": {
+        "addBatch": 259,
+        "commitOffsets": 20,
+        "getBatch": 5,
+        "latestOffset": 18,
+        "queryPlanning": 21,
+        "triggerExecution": 347,
+        "walCommit": 18
+      },
+      "eventTime": {
+        "avg": "2025-08-29T11:59:26.233Z",
+        "max": "2025-08-31T23:58:00.000Z",
+        "min": "2025-08-27T00:00:00.000Z",
+        "watermark": "2025-08-26T21:59:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 3694,
+          "numRowsUpdated": 3600,
+          "allUpdatesTimeMs": 13,
+          "numRowsRemoved": 3632,
+          "allRemovalsTimeMs": 0,
+          "commitTimeMs": 29,
+          "memoryUsedBytes": 1415584,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 22,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 673824
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 10
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 3600,
+          "inputRowsPerSecond": 11501.597444089457,
+          "processedRowsPerSecond": 10374.639769452451
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    },
+    {
+      "id": "0bc68b90-acf7-4ace-8c65-8b56f3ab2733",
+      "runId": "ca26bbb5-ada8-456b-9044-eae2e530617d",
+      "name": "main_usage_events",
+      "timestamp": "2026-11-18T02:27:58.927Z",
+      "batchId": 12,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "addBatch": 106,
+        "commitOffsets": 19,
+        "getBatch": 0,
+        "latestOffset": 0,
+        "queryPlanning": 15,
+        "triggerExecution": 161,
+        "walCommit": 18
+      },
+      "eventTime": {
+        "watermark": "2025-08-31T21:58:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "dedupeWithinWatermark",
+          "numRowsTotal": 129,
+          "numRowsUpdated": 0,
+          "allUpdatesTimeMs": 0,
+          "numRowsRemoved": 3565,
+          "allRemovalsTimeMs": 9,
+          "commitTimeMs": 28,
+          "memoryUsedBytes": 745184,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 2,
+          "numStateStoreInstances": 2,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 24,
+            "loadedMapCacheMissCount": 0,
+            "numDroppedDuplicateRows": 0,
+            "stateOnCurrentVersionSizeBytes": 96864
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/replay]",
+          "startOffset": {
+            "logOffset": 11
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/workspace/scratch/14240b363600/output/Cloud_Provider_Analytics_Entrega2/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    }
+  ]
+}

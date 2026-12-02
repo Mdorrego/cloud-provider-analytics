@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="507.27559055118115" height="325" preserveAspectRatio="xMinYMin meet" viewBox="0 0 507 325" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="507.27559055118115" height="325"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-325)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="110" y="282" width="280" height="38" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="208.737548828125" y="304" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,608) scale(1,-1)">Landing original</text>
+			<text x="169.5015625" y="291" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,582) scale(1,-1)">7 CSV y 120 JSONL preservados por hash</text>
+			<rect x="8" y="220" width="206" height="43" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="59.14233398437499" y="247" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,494) scale(1,-1)">Batch de cuatro CSV</text>
+			<text x="37.008544921875" y="229" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,458) scale(1,-1)">clientes usuarios facturación recursos</text>
+			<rect x="267" y="220" width="232" height="43" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="304.735595703125" y="247" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,494) scale(1,-1)">Replay derivado y dos streams</text>
+			<text x="308.025927734375" y="229" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,458) scale(1,-1)">auditoría y dedupe con watermark 2 h</text>
+			<path d="M 180,282 L 111,263 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="111 263, 108 269, 114 269" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+			<path d="M 320,282 L 382,263 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="382 263, 379 269, 385 269" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+			<rect x="8" y="157" width="206" height="43" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="60.38159179687499" y="184" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,368) scale(1,-1)">Bronze de maestros</text>
+			<text x="70.06142578125" y="166" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,332) scale(1,-1)">Parquet y metadatos</text>
+			<rect x="267" y="157" width="232" height="43" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="314.544189453125" y="184" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,368) scale(1,-1)">Bronze eventos y auditoría</text>
+			<text x="318.107275390625" y="166" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,332) scale(1,-1)">Parquet y checkpoints exclusivos</text>
+			<path d="M 111,220 L 111,200 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="111 200, 108 206, 114 206" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+			<path d="M 382,220 L 382,200 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="382 200, 379 206, 385 206" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+			<rect x="115" y="94" width="277" height="43" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="207.13330078125" y="121" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,242) scale(1,-1)">Silver conformado</text>
+			<text x="174.4412109375" y="103" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,206) scale(1,-1)">tipos joins flags y backfill batch explícito</text>
+			<path d="M 111,157 L 190,137 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="190 137, 187 143, 193 143" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+			<path d="M 382,157 L 315,137 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="315 137, 312 143, 318 143" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+			<rect x="8" y="32" width="155" height="43" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="57.025634765625" y="59" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,118) scale(1,-1)">Quarantine</text>
+			<text x="41.46884765625" y="41" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,82) scale(1,-1)">reglas payload y linaje</text>
+			<rect x="195" y="32" width="145" height="43" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="239.73095703125" y="59" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,118) scale(1,-1)">Gold diario</text>
+			<text x="233.037939453125" y="41" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,82) scale(1,-1)">costos uso y MAD</text>
+			<rect x="367" y="32" width="132" height="43" style="stroke: rgb(68%,71%,75%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(95%,96%,96%); fill-rule: evenodd;"/>
+			<text x="395.169677734375" y="59" style="font-family: DV-Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,118) scale(1,-1)">Cassandra real</text>
+			<text x="405.70380859375" y="41" style="font-family: DV; font-size: 7.8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,82) scale(1,-1)">upserts y CQL</text>
+			<path d="M 200,94 L 85,75 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="85 75, 82 81, 88 81" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+			<path d="M 268,94 L 268,75 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="268 75, 265 81, 271 81" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+			<path d="M 340,53 L 367,53 Z" style="stroke: rgb(38%,43%,51%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<polygon points="367 53, 361 50, 361 56" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(38%,43%,51%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

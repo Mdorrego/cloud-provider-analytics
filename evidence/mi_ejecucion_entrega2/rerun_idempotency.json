@@ -1,0 +1,14 @@
+{
+  "before": {
+    "rows": 11050,
+    "sha256": "bbcfb9808f5701b264d12434d1ebfbc79e1d013ad45958af9d923411cc6fe4df"
+  },
+  "after": {
+    "rows": 11050,
+    "sha256": "bbcfb9808f5701b264d12434d1ebfbc79e1d013ad45958af9d923411cc6fe4df"
+  },
+  "equal": true,
+  "bronze_before": 43200,
+  "bronze_after": 43200,
+  "new_input_rows": 0
+}

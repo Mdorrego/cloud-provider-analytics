@@ -1,0 +1,15 @@
+flowchart TD
+    L["Landing original inmutable"] --> B["Batch de cuatro CSV"]
+    L --> R["Replay JSONL cronológico derivado"]
+    B --> BM["Bronze maestros y facturación"]
+    R --> A["Bronze de auditoría y checkpoint"]
+    R --> D["Watermark 2 h y deduplicación"]
+    D --> BE["Bronze eventos y checkpoint"]
+    BM --> S["Silver con tipos joins y flags"]
+    BE --> S
+    A --> BF["Backfill batch explícito"]
+    BF --> S
+    A --> Q["Quarantine y trazabilidad"]
+    S --> Q
+    S --> G["Gold diario y analítica MAD"]
+    G --> C["Cassandra local real y consultas CQL"]

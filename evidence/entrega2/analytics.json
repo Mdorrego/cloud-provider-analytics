@@ -1,0 +1,44 @@
+{
+  "rows": 11050,
+  "totals": {
+    "observed_cost_usd": "147433.977800",
+    "eligible_cost_usd": "148351.575900",
+    "requests": "2186404.000000",
+    "genai_tokens": 2558359,
+    "carbon_kg": "367.502378",
+    "event_count": 43200
+  },
+  "daily_anomaly_flags": 247,
+  "mad_by_service": [
+    {
+      "service": "analytics",
+      "service_median": 13.4011,
+      "service_mad": 5.201499999999999
+    },
+    {
+      "service": "compute",
+      "service_median": 18.3837,
+      "service_mad": 8.3083
+    },
+    {
+      "service": "database",
+      "service_median": 10.6656,
+      "service_mad": 4.388400000000001
+    },
+    {
+      "service": "genai",
+      "service_median": 22.206,
+      "service_mad": 8.7796
+    },
+    {
+      "service": "networking",
+      "service_median": 1.949,
+      "service_mad": 0.7387000000000001
+    },
+    {
+      "service": "storage",
+      "service_median": 4.3272,
+      "service_mad": 1.8159999999999998
+    }
+  ]
+}

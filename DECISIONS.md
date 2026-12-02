@@ -1,30 +1,19 @@
-# Registro de decisiones - v1.0 / 01-11-2026
+# Decisiones de implementación de la segunda entrega
 
-| ID | Decisión | Justificación / alternativa |
-| --- | --- | --- |
-| D01 | Lambda | Snapshots batch y uso near real-time; Kappa exige replay de todos los maestros. |
-| D02 | Parquet por fecha/snapshot; Gold mensual | Poda por fechas sin explosión de carpetas por organización. |
-| D03 | Landing inmutable + SHA-256 | Reprocesamiento y auditoría; no corregir los originales. |
-| D04 | Ordenar una copia para replay | Los 120 shards mezclan fechas; 119 retroceden respecto al máximo anterior. |
-| D05 | Watermark 2 h propuesto + backfill | El umbral no está validado con llegadas productivas. No limita preservación en Landing. |
-| D06 | Métricas v2 ausentes permanecen null | No simular ceros ni cobertura histórica inexistente. |
-| D07 | Costos negativos identificados | Conservar neto crudo y separar certificación; falta validar si son ajustes legítimos. |
-| D08 | FX USD=1 propuesto con flag | Los 160 registros USD tienen FX distinto de 1; confirmar con negocio. |
-| D09 | requests usa unit=count | Mapeo medido; cpu_hours=hours y storage_gb_hours=gb_hours. |
-| D10 | Upsert de totales absolutos | No sumar nuevamente un micro-lote reintentado. Recalcular períodos afectados. |
-| D11 | NPS/CSAT pendientes de contrato | No asumir que nps_surveys es una respuesta individual 0-10. |
-| D12 | Snapshots antes que SCD2 fabricada | El ZIP no trae historial de cambios de maestros. |
+Versión 2.0. Autor Matías Dorrego. Corte 18/11/2026, 19:00 Argentina.
 
-## Modelo de serving preliminar (diseño, no implementado)
-
-- `org_daily_usage_by_service`: grano `(org_id, usage_date, service)`; conservar costo neto, costo certificado cuando aplique, requests conocidos y cobertura.
-- Cassandra para consulta por organización y rango: partition key `(org_id, usage_month)`; clustering `(usage_date, service)`. Consultar los meses necesarios y unir resultados en la aplicación, sin `ALLOW FILTERING`.
-- Top-N de servicios en 14 días: leer el rango acotado y sumar/ordenar los seis servicios en la aplicación. Alternativa futura: tabla preagregada por ventana; no prometer `GROUP BY` arbitrario de Cassandra.
-- Tickets: grano `(org_id, date, severity)` y bucket mensual. `sla_breach_rate = breached / tickets_with_known_sla`; CSAT promedio sobre válidos conocidos. Un ticket sin resolución sigue abierto; no se imputa resolución.
-- Revenue: `(org_id, month)`, pendiente de créditos, impuestos y FX; facturación no debe multiplicarse por joins con eventos.
-- GenAI: `(org_id, date)`, con `tokens_known_count` y disponibilidad. Evitar imputar tokens a eventos v1.
-- Flags de anomalía iniciales: negativos y fallos de dominio. MAD/percentiles por organización/servicio tras reunir historia suficiente; no se declara un score entrenado ni umbral de spike validado.
-
-## Preguntas abiertas
-
-Integrantes, repositorio y canal; créditos nulos y signo; base de impuestos; escalas NPS/CSAT; definición de costo certificado; objetivo real de latencia y tardanza; versiones Spark/JDK; asignación de roles y aprobación de retenciones.
+1. **Lambda local.** Batch conserva los maestros/facturación; Structured Streaming maneja eventos. Silver y Gold se reconstruyen tras drenar cada invocación. Kappa no aporta valor a los snapshots. No se despliegan HDFS/YARN: local[2] usa el plan de Spark en una PC; en escala, YARN podría asignar contenedores, memoria y vcores a ejecutores.
+2. **Fuentes intactas.** ZIP oficial y SHA-256 por archivo. Replay cronológico derivado, con payload original, ruta y hash. Los shards originales mezclan hasta 60 días: el nombre del archivo no define tiempo de evento. El replay es un simulador de llegada, no una medición de latencia productiva.
+3. **Bronze de auditoría y Bronze operativo.** Dos consultas y dos checkpoints: la primera conserva incluso JSON corrupto; la segunda valida identidad/tiempo y aplica watermark 2h + dropDuplicatesWithinWatermark(event_id). Tener auditoría evita una pérdida silenciosa ante tardíos y habilita backfill.
+4. **Garantías acotadas.** availableNow procesa pendientes y termina. El checkpoint no reemplaza claves de negocio. Silver deduplica globalmente, Gold reconstruye totales absolutos y Cassandra hace upsert. No se promete exactly-once transaccional entre sistemas ni recuperación ante pérdida del disco local.
+5. **Tipos explícitos y precisión.** Contratos StringType explícitos para transportar campos ambiguos; columnas estándar Decimal(24,6), timestamp UTC, enteros, booleanos y fechas. Se conserva cada valor crudo. try_cast produce null controlado; las reglas clasifican el fallo. CSV con escape de comillas dobles para tags_json.
+6. **Calidad por métrica.** Costo < -0,01 se conserva observado, se marca y excluye de daily_cost_usd. Valor sin unidad se excluye del uso pero no del costo válido. Quarantine registra incidencias por evento y lista de reglas; no es una tabla de filas mutuamente excluyente con Silver. Claves/esquema/referencias inválidas bloquean el evento completo para Gold.
+7. **Ausencia y cobertura.** No reemplazar null v1 con cero. carbon_kg y genai_tokens conservan null sin observaciones válidas. Cobertura carbono usa eventos v2; cobertura tokens usa eventos GenAI v2; cobertura requests usa eventos metric=requests. Los denominadores se publican.
+8. **Snapshot dimensional.** Join con 80 organizaciones y 400 recursos, broadcast por tamaño. Se preserva el grano y se controla integridad. No existe historial suficiente para SCD2; la etiqueta industrial/plan es la del snapshot disponible, no un atributo histórico certificado.
+9. **Parquet y archivos.** Bronze por ingest_date, maestros por snapshot_date, billing por billing_month; Silver por fecha del evento y Gold por mes. No particionar por org_id/event_id. Dos particiones de shuffle; coalesce(1) tras transformar cada snapshot para no multiplicar archivos de la muestra. Medir rutas/tamaños; en producción usar varias particiones y compactar a tamaños medidos.
+10. **Serving query-first.** Partition key (org_id,service,usage_month), clustering usage_date DESC, hasta 31 filas por partición. Soporta rangos de fechas de un servicio y últimas fechas. Cross-month requiere varias consultas. Un Top-N por organización necesita otra tabla, no ALLOW FILTERING.
+11. **Servidor acreditado.** Cassandra 5.0.6 real en loopback, RF=1 y LOCAL_ONE. Es demo de persistencia y consultas; no es HA. En producción considerar RF=3 y LOCAL_QUORUM según topología. Astra es configurable con SCB/token, sin CREATE KEYSPACE por CQL; no se presenta como probado en Astra.
+12. **Analítica descriptiva MAD.** Mediana y desviación absoluta mediana de costo diario por servicio; score = 0,67448975*(costo-mediana)/MAD; señal alta si score>3,5. Si MAD=0, score null y sin flag. Usa el histórico disponible, sin prometer predicción ni detección supervisada. El umbral requiere validación FinOps; no hay precisión/recall sin etiquetas.
+13. **Promoción y reintentos.** Escritura Parquet temporal y swap local bajo bloqueo de escritor. Cassandra publica valores absolutos con prepared statements idempotentes, no contadores. Prueba por lectura completa del pequeño mart y digest, además de conteos; una falla a mitad de carga puede dejar temporalmente filas de versiones distintas. Un run exitoso deja la tabla reconciliada.
+14. **Facturación.** Se ingesta billing_monthly con tipos; revenue no se certifica porque credits/FX requieren decisiones de negocio. USD con FX distinto de 1 y los créditos nulos siguen siendo temas del cierre final. No sumar monedas ni llamar revenue al costo de uso.
+15. **Evolución de v1.** Se implementan los componentes antes propuestos. No se encontró una devolución docente concreta: no se atribuyen al profesor estas correcciones técnicas. El backlog posterior a la demo debe actualizarse con el feedback real del 18/11.

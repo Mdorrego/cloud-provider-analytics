@@ -1,0 +1,382 @@
+[
+  {
+    "path": "datalake/quarantine/usage_events/ingest_date=2026-11-18/part-00000-ff6ddfd8-da2f-442c-bcf7-0397e015a81f.c000.snappy.parquet",
+    "bytes": 214822
+  },
+  {
+    "path": "datalake/quarantine/customers_orgs/snapshot_date=2026-11-18/part-00000-814cb525-46d3-4901-af9d-bf4e5e2beb61.c000.snappy.parquet",
+    "bytes": 1595
+  },
+  {
+    "path": "datalake/gold/org_daily_usage_by_service/usage_month=2025-08/part-00000-80e1aef5-c5fd-4616-8944-150ecda8548f.c000.snappy.parquet",
+    "bytes": 273764
+  },
+  {
+    "path": "datalake/gold/org_daily_usage_by_service/usage_month=2025-07/part-00000-80e1aef5-c5fd-4616-8944-150ecda8548f.c000.snappy.parquet",
+    "bytes": 237625
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-64af539f-fe8c-4378-8f01-0fb9a1153f50.c000.snappy.parquet",
+    "bytes": 490226
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-b50a16b9-ae0c-4bb0-8d4e-93bbfe96ce64.c000.snappy.parquet",
+    "bytes": 490919
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-a8911bbe-41ec-4b41-bec1-62920d2575af.c000.snappy.parquet",
+    "bytes": 490543
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-80118c1b-a253-4ec6-abf0-de924c39dfa8.c000.snappy.parquet",
+    "bytes": 491986
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-350136ab-8cde-40f2-9500-f634fe3095e9.c000.snappy.parquet",
+    "bytes": 490489
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-f3fd664b-e2fe-4d5d-9779-d86d19763c70.c000.snappy.parquet",
+    "bytes": 491168
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-8a1a477c-13a8-4aa3-92c2-08be8cadaeb4.c000.snappy.parquet",
+    "bytes": 442864
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-cca4e773-de43-4192-b266-5666bc9aa9b4.c000.snappy.parquet",
+    "bytes": 441675
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-c21ec034-4e5f-4252-9d1f-3c7013246035.c000.snappy.parquet",
+    "bytes": 490860
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-66279bbf-0f5d-4c9f-9d24-00397eeb7fc6.c000.snappy.parquet",
+    "bytes": 490735
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-76e9d569-f74f-43a1-90e8-afc7f531bd46.c000.snappy.parquet",
+    "bytes": 490070
+  },
+  {
+    "path": "datalake/bronze/usage_audit/ingest_date=2026-11-18/part-00000-1be1e2e8-925f-490e-b888-aef90b5626a0.c000.snappy.parquet",
+    "bytes": 441692
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-81535f3b-9ded-4232-aacc-31a4cda15061.c000.snappy.parquet",
+    "bytes": 493131
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-457a2b8f-0f95-4820-b890-958beefcb5dc.c000.snappy.parquet",
+    "bytes": 493720
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-c74d155e-4cbf-4b3a-91ad-84f5ed6c5126.c000.snappy.parquet",
+    "bytes": 494844
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-223b2ccc-03f6-4aa8-aebe-ab3bffd50383.c000.snappy.parquet",
+    "bytes": 446099
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-c12e2edc-f168-4157-986a-b1b40aee64e0.c000.snappy.parquet",
+    "bytes": 445497
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-548eca54-2703-4bbe-bbd9-7f7285231ba1.c000.snappy.parquet",
+    "bytes": 445574
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-a26bc4ee-3d34-4e09-88f9-131f623f7ab7.c000.snappy.parquet",
+    "bytes": 493851
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-97d5b0eb-b84e-4d85-bba1-505acd5221a2.c000.snappy.parquet",
+    "bytes": 493790
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-d834c1ee-5b48-41eb-9b0b-9ac060242951.c000.snappy.parquet",
+    "bytes": 493532
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-0f7fe241-044e-4783-b5d9-9f632ffe961e.c000.snappy.parquet",
+    "bytes": 493362
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-1e639033-4bf7-4558-84fd-ea6a4032c9e1.c000.snappy.parquet",
+    "bytes": 493748
+  },
+  {
+    "path": "datalake/bronze/usage_events/ingest_date=2026-11-18/part-00000-536574a6-8f17-4b1f-973b-edb7865e4a5c.c000.snappy.parquet",
+    "bytes": 493978
+  },
+  {
+    "path": "datalake/bronze/users/snapshot_date=2026-11-18/part-00000-7437fbff-3ad3-4324-8790-74026f5a1d1b.c000.snappy.parquet",
+    "bytes": 27753
+  },
+  {
+    "path": "datalake/bronze/resources/snapshot_date=2026-11-18/part-00000-66558ce5-b681-4999-ab50-a5f8c2290961.c000.snappy.parquet",
+    "bytes": 13433
+  },
+  {
+    "path": "datalake/bronze/customers_orgs/snapshot_date=2026-11-18/part-00000-3875e2f4-a968-4958-b0f8-35ab0b14409a.c000.snappy.parquet",
+    "bytes": 8810
+  },
+  {
+    "path": "datalake/bronze/billing_monthly/billing_month=2025-06/part-00000-07125151-5cd2-4bd5-8fcd-98f9bea11878.c000.snappy.parquet",
+    "bytes": 10838
+  },
+  {
+    "path": "datalake/bronze/billing_monthly/billing_month=2025-07/part-00000-07125151-5cd2-4bd5-8fcd-98f9bea11878.c000.snappy.parquet",
+    "bytes": 10809
+  },
+  {
+    "path": "datalake/bronze/billing_monthly/billing_month=2025-08/part-00000-07125151-5cd2-4bd5-8fcd-98f9bea11878.c000.snappy.parquet",
+    "bytes": 10999
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-21/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136874
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-18/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 135997
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-13/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 126542
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-24/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136184
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-02/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137162
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-23/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137341
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-23/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136484
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-22/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136648
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-10/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137001
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-25/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136800
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-13/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136648
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-31/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136977
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-04/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125609
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-09/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137622
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-07/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136651
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-15/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125597
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-29/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136439
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-29/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137766
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-30/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 135972
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-19/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136337
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-09/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125142
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-24/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136004
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-30/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136468
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-27/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136161
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-14/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 126501
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-28/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137174
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-21/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136317
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-11/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136319
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-27/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136720
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-15/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137372
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-25/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136653
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-19/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137357
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-31/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136914
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-05/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137258
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-14/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136412
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-04/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137425
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-01/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137669
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-08/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125811
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-06/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125522
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-11/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 126313
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-22/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136641
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-12/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137523
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-10/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125920
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-28/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136027
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-06/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136478
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-03/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125491
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-08/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136536
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-20/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137528
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-26/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136825
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-16/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137423
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-12/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125880
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-07/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 126316
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-20/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 137319
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-18/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136508
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-05/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125623
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-17/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136515
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-08-03/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 135378
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-16/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125506
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-17/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 125704
+  },
+  {
+    "path": "datalake/silver/usage_events/event_date=2025-07-26/part-00000-ac89744d-8fdc-4226-88d2-62777138e4cd.c000.snappy.parquet",
+    "bytes": 136628
+  },
+  {
+    "path": "datalake/silver/customers_orgs/snapshot_date=2026-11-18/part-00000-a8fad2a4-5828-4410-bcb1-f8850fed2439.c000.snappy.parquet",
+    "bytes": 9287
+  }
+]

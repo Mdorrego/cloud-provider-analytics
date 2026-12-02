@@ -1,0 +1,134 @@
+[
+  {
+    "event_id": "evt_01xb4ljijao2",
+    "event_date": "2025-08-08",
+    "source_file": "usage_events_stream/events_part_0104.jsonl",
+    "source_sha256": "9f0b4c130f43e731d0b56627a0c86a31f32ed9cf570ed8f130cdd7f8b9cd8ac4",
+    "_raw_payload": "{\"event_id\": \"evt_01xb4ljijao2\", \"timestamp\": \"2025-08-08T11:33:00Z\", \"org_id\": \"org_axeqbnhl\", \"resource_id\": \"res_9c65fpys\", \"service\": \"compute\", \"region\": \"ap-northeast\", \"metric\": \"cpu_hours\", \"value\": 1.7567, \"unit\": null, \"cost_usd_increment\": 0.1357, \"schema_version\": 2, \"carbon_kg\": 0.000351}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_04lp8d11m625",
+    "event_date": "2025-07-14",
+    "source_file": "usage_events_stream/events_part_0070.jsonl",
+    "source_sha256": "76dc40f8602c1fddd63a170ef43bbd859be6074c538e816b68d85da7efab08fe",
+    "_raw_payload": "{\"event_id\": \"evt_04lp8d11m625\", \"timestamp\": \"2025-07-14T14:44:00Z\", \"org_id\": \"org_cvs4f8cg\", \"resource_id\": \"res_41mpw57g\", \"service\": \"storage\", \"region\": \"eu-west\", \"metric\": \"requests\", \"value\": 99.0, \"unit\": null, \"cost_usd_increment\": 2.4317, \"schema_version\": 1}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_05rs1cd7uxv6",
+    "event_date": "2025-08-05",
+    "source_file": "usage_events_stream/events_part_0009.jsonl",
+    "source_sha256": "fe6ec8f1cfc30dcb66e700e6367835a3b7fa05bf51723f781367e48fb3f088ad",
+    "_raw_payload": "{\"event_id\": \"evt_05rs1cd7uxv6\", \"timestamp\": \"2025-08-05T15:21:00Z\", \"org_id\": \"org_1n13jcat\", \"resource_id\": \"res_h2r9pegl\", \"service\": \"compute\", \"region\": \"sa-east\", \"metric\": \"requests\", \"value\": 119.0, \"unit\": \"count\", \"cost_usd_increment\": -7.7014, \"schema_version\": 2, \"carbon_kg\": 0.0238}",
+    "quality_flags": [
+      "COST_BELOW_MIN"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_067adx33efqf",
+    "event_date": "2025-08-05",
+    "source_file": "usage_events_stream/events_part_0042.jsonl",
+    "source_sha256": "8aaca4bb2d228167b35204d7923d80d17e92c1236adaee72811deb157e73ff70",
+    "_raw_payload": "{\"event_id\": \"evt_067adx33efqf\", \"timestamp\": \"2025-08-05T23:27:00Z\", \"org_id\": \"org_5935a0l7\", \"resource_id\": \"res_bnkfvdhl\", \"service\": \"networking\", \"region\": \"ap-northeast\", \"metric\": \"requests\", \"value\": 133.0, \"unit\": null, \"cost_usd_increment\": 1.6365, \"schema_version\": 2, \"carbon_kg\": 0.0266}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_0a93937k734v",
+    "event_date": "2025-08-07",
+    "source_file": "usage_events_stream/events_part_0011.jsonl",
+    "source_sha256": "7b828284808e09bba71c610772974b0de028354654eb1426fa03bf678b7c7051",
+    "_raw_payload": "{\"event_id\": \"evt_0a93937k734v\", \"timestamp\": \"2025-08-07T03:42:00Z\", \"org_id\": \"org_okep7y6w\", \"resource_id\": \"res_64caqkdm\", \"service\": \"networking\", \"region\": \"us-west\", \"metric\": \"requests\", \"value\": 136.0, \"unit\": null, \"cost_usd_increment\": 1.5524, \"schema_version\": 2, \"carbon_kg\": 0.0272}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_0acaofdog0sv",
+    "event_date": "2025-07-12",
+    "source_file": "usage_events_stream/events_part_0105.jsonl",
+    "source_sha256": "96ce8710efa9a3d897776ffa45fdcd3bdca713e1bc516f9811718279c4509362",
+    "_raw_payload": "{\"event_id\": \"evt_0acaofdog0sv\", \"timestamp\": \"2025-07-12T11:18:00Z\", \"org_id\": \"org_1swjckjl\", \"resource_id\": \"res_3lww7opi\", \"service\": \"compute\", \"region\": \"ap-south\", \"metric\": \"storage_gb_hours\", \"value\": 2.451, \"unit\": null, \"cost_usd_increment\": 0.16, \"schema_version\": 1}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_0c0ixi5fmpf9",
+    "event_date": "2025-07-07",
+    "source_file": "usage_events_stream/events_part_0005.jsonl",
+    "source_sha256": "d6435f1feb6abd9b0965a0471d9d3e99b23640a6e096b3bcdd09dd8b010613fb",
+    "_raw_payload": "{\"event_id\": \"evt_0c0ixi5fmpf9\", \"timestamp\": \"2025-07-07T00:26:00Z\", \"org_id\": \"org_uzfk8ut0\", \"resource_id\": \"res_x4zcrhyq\", \"service\": \"genai\", \"region\": \"sa-east\", \"metric\": \"cpu_hours\", \"value\": 1.0468, \"unit\": null, \"cost_usd_increment\": 0.1437, \"schema_version\": 1}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_0cv5buafk8bw",
+    "event_date": "2025-08-10",
+    "source_file": "usage_events_stream/events_part_0116.jsonl",
+    "source_sha256": "7ed01bbc94354ed20bfc8d6abc84f9051c73668b392d4080557dd068b06bb3a5",
+    "_raw_payload": "{\"event_id\": \"evt_0cv5buafk8bw\", \"timestamp\": \"2025-08-10T13:10:00Z\", \"org_id\": \"org_d14ve92m\", \"resource_id\": \"res_g8t922d0\", \"service\": \"storage\", \"region\": \"eu-central\", \"metric\": \"storage_gb_hours\", \"value\": 8.2073, \"unit\": null, \"cost_usd_increment\": 0.1876, \"schema_version\": 2, \"carbon_kg\": 0.001641}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_0h521w4meqiz",
+    "event_date": "2025-07-25",
+    "source_file": "usage_events_stream/events_part_0037.jsonl",
+    "source_sha256": "e77c237b55ce60a12e59f51d9b478efec4b9c0eafb647f2743a36cd7cc94c3c8",
+    "_raw_payload": "{\"event_id\": \"evt_0h521w4meqiz\", \"timestamp\": \"2025-07-25T10:40:00Z\", \"org_id\": \"org_a7tz0ync\", \"resource_id\": \"res_h1te48m2\", \"service\": \"compute\", \"region\": \"eu-west\", \"metric\": \"requests\", \"value\": \"108.0\", \"unit\": null, \"cost_usd_increment\": 8.6313, \"schema_version\": 2, \"carbon_kg\": 0.0216}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_0h6x9qbluc03",
+    "event_date": "2025-07-13",
+    "source_file": "usage_events_stream/events_part_0118.jsonl",
+    "source_sha256": "c9121c0766f33ddeac082dbabc70c057d49b1db6e7f267342ad22867d9cbb4ee",
+    "_raw_payload": "{\"event_id\": \"evt_0h6x9qbluc03\", \"timestamp\": \"2025-07-13T21:07:00Z\", \"org_id\": \"org_om5igqpk\", \"resource_id\": \"res_ur2yupma\", \"service\": \"compute\", \"region\": \"ap-south\", \"metric\": \"cpu_hours\", \"value\": 2.5972, \"unit\": null, \"cost_usd_increment\": 0.1986, \"schema_version\": 1}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_0ih1qmfmcxg9",
+    "event_date": "2025-08-25",
+    "source_file": "usage_events_stream/events_part_0036.jsonl",
+    "source_sha256": "1881ea2dab8dede1138d64ac9e43d2259a1b4d33040c7a2f1470dad9e6888ad6",
+    "_raw_payload": "{\"event_id\": \"evt_0ih1qmfmcxg9\", \"timestamp\": \"2025-08-25T18:59:00Z\", \"org_id\": \"org_i3qk2iag\", \"resource_id\": \"res_oulwozq4\", \"service\": \"compute\", \"region\": \"eu-central\", \"metric\": \"cpu_hours\", \"value\": 2.2607, \"unit\": null, \"cost_usd_increment\": 0.1874, \"schema_version\": 2, \"carbon_kg\": 0.000452}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  },
+  {
+    "event_id": "evt_0jcd4fpinikn",
+    "event_date": "2025-07-07",
+    "source_file": "usage_events_stream/events_part_0019.jsonl",
+    "source_sha256": "93aca8cf01ecde3d7946bd39bb96be8445b354b8de7e77e0ef00599ae04b912b",
+    "_raw_payload": "{\"event_id\": \"evt_0jcd4fpinikn\", \"timestamp\": \"2025-07-07T23:33:00Z\", \"org_id\": \"org_53lc58dr\", \"resource_id\": \"res_nbhgpbkt\", \"service\": \"networking\", \"region\": \"ap-northeast\", \"metric\": \"requests\", \"value\": 110.0, \"unit\": null, \"cost_usd_increment\": 0.7485, \"schema_version\": 1}",
+    "quality_flags": [
+      "VALUE_WITHOUT_UNIT"
+    ],
+    "ingest_date": "2026-12-02"
+  }
+]

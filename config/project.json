@@ -1,46 +1,43 @@
 {
-  "design_version": "1.0",
-  "design_date": "2026-11-01",
-  "delivery_scope": "first_partial_design_and_foundation",
-  "implemented": [
-    "archive_extraction",
-    "read_only_full_profile",
-    "local_mapreduce_reference"
-  ],
-  "proposed": {
-    "pattern": "Lambda",
-    "intermediate_format": "Parquet",
-    "stream_watermark": "2 hours; pending late-data measurement",
-    "freshness_slo_minutes": 5,
-    "requests_unit": "count",
-    "event_time_zone": "UTC",
-    "retain_missing_v2_as_null": true,
-    "raw_cost_negative_threshold": "-0.01",
-    "usd_fx_policy": "1 plus inconsistency flag; pending business approval",
-    "retention_days": {
-      "landing": 180,
-      "bronze": 90,
-      "silver": 180,
-      "quarantine": 90
-    },
-    "gold_retention_months": 13
+  "version": "2.0",
+  "author": "Matías Dorrego",
+  "deadline_argentina": "2026-11-18T19:00:00-03:00",
+  "pattern": "Lambda local",
+  "spark": "3.5.7",
+  "cassandra": "5.0.6",
+  "java_validated": "17.0.9",
+  "watermark": "2 hours",
+  "deduplication": "event_id within watermark; global in Silver",
+  "stream_trigger": "availableNow",
+  "timezone": "UTC",
+  "cost_min": "-0.01",
+  "mad_threshold": 3.5,
+  "partitions": {
+    "bronze_events": "ingest_date",
+    "batch": "snapshot_date or billing_month",
+    "silver_events": "event_date",
+    "gold": "usage_month"
   },
-  "paths": {
-    "landing": "data/raw/datalake/landing",
-    "profile": "evidence/profile",
-    "batch_reference": "evidence/batch_reference"
+  "serving_key": {
+    "partition": [
+      "org_id",
+      "service",
+      "usage_month"
+    ],
+    "clustering": [
+      "usage_date DESC"
+    ]
   },
-  "open_decisions": [
-    "team_members",
-    "remote_repository",
-    "credits_null_and_sign",
-    "nps_csat_scales",
-    "stream_delay_distribution",
-    "Spark_Java_versions"
-  ],
   "source_urls": [
-    "https://drive.google.com/file/d/1QYbozOeRe00IduVfMnNFNlXCkrW4ahbx/view?usp=drivesdk",
-    "https://drive.google.com/file/d/1a64xOAl1mV5U6p1DtBXCBZ4IrRmuledo/view?usp=drivesdk",
-    "https://drive.google.com/file/d/19h2aPw2dpY4u6CiOufDs-iy0hOv5RfoT/view?usp=drivesdk"
+    "https://drive.google.com/file/d/1QYbozOeRe00IduVfMnNFNlXCkrW4ahbx/view",
+    "https://drive.google.com/file/d/1a64xOAl1mV5U6p1DtBXCBZ4IrRmuledo/view",
+    "https://drive.google.com/file/d/19h2aPw2dpY4u6CiOufDs-iy0hOv5RfoT/view"
+  ],
+  "open_decisions": [
+    "credits_and_FX",
+    "Astra_specific_requirement",
+    "feedback_first_delivery",
+    "remote_repository",
+    "production_freshness_SLO"
   ]
 }

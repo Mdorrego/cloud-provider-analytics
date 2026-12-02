@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-02T00:30:40.402633+00:00",
+  "generated_at_utc": "2026-11-01T20:34:43.265724+00:00",
   "environment": {
-    "python": "3.12.3",
-    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.39"
   },
   "landing_bytes": 13235421,
   "landing_files": 127,

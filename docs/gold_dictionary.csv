@@ -1,0 +1,35 @@
+campo,tipo_cassandra,definicion
+org_id,text,Organización; parte de la partition key
+service,text,Servicio normalizado; parte de la partition key
+usage_month,text,Mes UTC yyyy-MM; bucket de partición
+usage_date,date,Día UTC; clustering descendente y grano diario
+industry,text,Industria del snapshot dimensional disponible
+plan_tier,text,Plan del snapshot dimensional disponible
+event_count,bigint,Eventos elegibles en el grano diario
+observed_daily_cost_usd,decimal,"Suma de todos los costos numéricos observados, incluidos negativos"
+daily_cost_usd,decimal,Suma de costos >= -0.01 USD; no certifica revenue
+eligible_cost_observations,bigint,Eventos con costo elegible
+excluded_cost_events,bigint,Eventos sin costo elegible
+requests,decimal,"Suma value no negativo de metric=requests, unit=count; null sin observaciones"
+requests_observations,bigint,Número de observaciones válidas de requests
+requests_events,bigint,Número de eventos metric=requests
+cpu_hours,decimal,"Suma value no negativo de metric=cpu_hours, unit=hours; null sin observaciones"
+cpu_hours_observations,bigint,Número de observaciones válidas de cpu_hours
+cpu_hours_events,bigint,Número de eventos metric=cpu_hours
+storage_gb_hours,decimal,"Suma value no negativo de metric=storage_gb_hours, unit=gb_hours; null sin observaciones"
+storage_gb_hours_observations,bigint,Número de observaciones válidas de storage_gb_hours
+storage_gb_hours_events,bigint,Número de eventos metric=storage_gb_hours
+carbon_kg,decimal,Suma carbono válido v2; null si no hay observaciones
+carbon_observations,bigint,Observaciones válidas de carbono v2
+carbon_coverage,double,carbon_observations / v2_event_count; null con denominador cero
+genai_tokens,bigint,Suma tokens válidos de GenAI v2; null si no hay observaciones
+genai_token_observations,bigint,Observaciones válidas de tokens GenAI v2
+genai_tokens_coverage,double,genai_token_observations / genai_v2_event_count; null con denominador cero
+v2_event_count,bigint,Eventos v2; denominador de cobertura carbono
+genai_v2_event_count,bigint,Eventos GenAI v2; denominador de cobertura tokens
+quality_incident_events,bigint,Eventos con al menos un quality_flag
+requests_coverage,double,requests_observations / requests_events; null con denominador cero
+service_median,double,Mediana aproximada del costo diario por servicio
+service_mad,double,Mediana aproximada de desviaciones absolutas por servicio
+anomaly_score,double,0.67448975*(daily_cost_usd-service_median)/service_mad; null si MAD=0
+cost_anomaly,boolean,True si anomaly_score>3.5; candidato a revisión

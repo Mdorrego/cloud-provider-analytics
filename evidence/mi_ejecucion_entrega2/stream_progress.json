@@ -1,0 +1,77 @@
+{
+  "usage_audit": [
+    {
+      "id": "9ea308b0-d6ed-4384-97b3-f6653d513c01",
+      "runId": "d49b8438-43e9-48a9-bb97-8c30e9dc54e1",
+      "name": "main_usage_audit",
+      "timestamp": "2026-12-02T17:09:26.800Z",
+      "batchId": 12,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 1,
+        "triggerExecution": 34
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 11
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_audit]",
+        "numOutputRows": -1
+      }
+    }
+  ],
+  "usage_events": [
+    {
+      "id": "020e465a-74bf-4e57-8af6-cb74028d6b6d",
+      "runId": "2077a70f-f8f1-40e4-946a-23f359bb1f6f",
+      "name": "main_usage_events",
+      "timestamp": "2026-12-02T17:09:26.880Z",
+      "batchId": 13,
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "durationMs": {
+        "latestOffset": 0,
+        "triggerExecution": 11
+      },
+      "eventTime": {
+        "watermark": "2025-08-31T21:58:00.000Z"
+      },
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/home/matias/mineria/proyecto/run/replay]",
+          "startOffset": {
+            "logOffset": 11
+          },
+          "endOffset": {
+            "logOffset": 11
+          },
+          "latestOffset": null,
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0
+        }
+      ],
+      "sink": {
+        "description": "FileSink[/home/matias/mineria/proyecto/run/datalake/bronze/usage_events]",
+        "numOutputRows": -1
+      }
+    }
+  ]
+}
